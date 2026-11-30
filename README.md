@@ -218,6 +218,7 @@ If you want to contribute, create a PR or contact me [@ottosulin](https://mastod
 * [BaxBench](https://github.com/logic-star-ai/baxbench) - _Benchmark for evaluating LLM-generated backend code security — tests whether AI-generated web services contain exploitable vulnerabilities_
 * [auto-pen-bench](https://github.com/lucagioacchini/auto-pen-bench) - _Benchmark for evaluating automated penetration testing agents across network and web application scenarios_
 * [AgentLeak](https://github.com/Privatris/AgentLeak) - _Privacy-leakage benchmark for multi-agent LLM systems (IEEE Access 2026): 7 communication pathways, 1,000 scenarios and 4,979 traces, finding 68.8% inter-agent leakage vs 27.2% in final outputs._ [[Paper]](https://arxiv.org/abs/2602.11510) [[Toolkit]](https://github.com/yagobski/agentleak)
+* [sandbox-conformance](https://github.com/carlostapiacl/sandbox-conformance) - _Open lab that measures sandboxes for AI coding agents (sandbox-runtime, nono, Codex CLI, landrun, TartarOS): runnable contracts taken from their own test suites, each with an attack, a control that must keep working and a checked effect, run with and without the sandbox._
 
 ## Model Leaderboards
 
@@ -304,6 +305,9 @@ Live rankings of how models and agents perform on security work. Unlike the benc
 * [Weir](https://github.com/IdoGol24/weir) - _Finds API keys an AI agent leaks: plants fake keys, runs the agent's own flows offline and reports every span, log, console line or request a key reached, with a leak, clean or incomplete verdict. For Claude Code, a status line, session audit and optional PostToolUse redaction hook track your real keys by keyed fingerprint, never by value. Apache-2.0._
 * [E2B](https://github.com/e2b-dev/E2B) - _Open-source secure sandboxed cloud environments for running AI-generated code. Provides isolated execution with filesystem, network, and process controls_
 * [AsItIs](https://github.com/Katta041/asitis-agent-tools) - _Read-only linter for agent instruction files (CLAUDE.md, AGENTS.md, SKILL.md, Cursor rules) that flags hidden instructions, invisible characters and over-broad permissions in agent settings. Ships as a CLI, MCP server and GitHub Action with SARIF._
+* [TartarOS](https://github.com/carlostapiacl/tartaros) - _Local sandbox for AI coding agents in one Rust binary: Landlock and seccomp on Linux, Seatbelt on macOS, Windows in preview. Keeps credentials out of reach, limits egress to a domain allowlist and protects files that would run later outside the box (git hooks, agent configs). Alpha._
+* [seisin](https://github.com/carlostapiacl/seisin) - _Permission layer for several coding agents in one repository: each role gets its own folders and keys, enforced by an OS sandbox (TartarOS or sandbox-runtime), and a denied write names the role that owns the file._
+* [keyreeve](https://github.com/carlostapiacl/keyreeve) - _macOS key vault for agents. Keys are sealed with the Secure Enclave as age files; a command runs with a stand-in key and a local proxy adds the real one only on requests to that key's provider, so the agent never sees it. Alpha._
 
 ### MCP Security
 * [Awesome-MCP-Security](https://github.com/Puliczek/awesome-mcp-security) - _Everything you need to know about Model Context Protocol (MCP) security._
