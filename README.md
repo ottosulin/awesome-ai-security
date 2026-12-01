@@ -239,8 +239,7 @@ If you want to contribute, create a PR or contact me [@ottosulin](https://mastod
 * [MCP Audit VSCode Extension](https://github.com/Agentity-com/mcp-audit-extension) - _Audit and log all GitHub Copilot MCP tool calls in VSCode centrally with ease._
 * [MCP-Scan](https://github.com/invariantlabs-ai/mcp-scan) - _A security scanning tool for MCP servers_
 * [ATR (Agent Threat Rules)](https://github.com/Agent-Threat-Rule/agent-threat-rules) - _Open-source detection rules for AI agent threats. 108 regex rules covering prompt injection, tool poisoning, credential exfiltration across 9 categories. Used by Cisco AI Defense. MIT licensed._
-
-* [Viridis Security Preflight](https://github.com/jdhart81/viridis-agent-fleet/tree/main/security-preflight-agent) — _Static security check for MCP servers: declared auth, closed tool schemas, approval policy for high-impact tools and injection indicators, with a signed, input-redacted receipt and a verifiable badge for passing servers. First assessment per server free, then $1 USDC via x402. Remote: `https://mcp.viridis-security.com/security-preflight/mcp`._
+* [Viridis Security Preflight](https://github.com/jdhart81/viridis-agent-fleet/tree/main/security-preflight-agent) - _Static security check for MCP servers: declared auth, closed tool schemas, approval policy for high-impact tools and injection indicators, with a signed, input-redacted receipt and a verifiable badge for passing servers. First assessment per server free, then $1 USDC via x402. Remote: `https://mcp.viridis-security.com/security-preflight/mcp`._
 
 ### Model & Artifact Scanning
 * [modelscan](https://github.com/protectai/modelscan) - _ModelScan is an open source project from Protect AI that scans models to determine if they contain unsafe code._
