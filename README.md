@@ -371,6 +371,7 @@ Live rankings of how models and agents perform on security work. Unlike the benc
 * [OWASP AIBOM](https://github.com/OWASP/owasp-aibom) - _AI Bill of Materials_
 * [Trusera ai-bom](https://github.com/Trusera/ai-bom) - _AI Bill of Materials — discover every AI agent, model, and API in your infrastructure_
 * [model-transparency](https://github.com/sigstore/model-transparency) - _Sigstore-based tooling for signing and verifying ML model provenance, enabling supply chain integrity for AI artifacts_
+* [workrr trust](https://github.com/workrr-trust/certify) - _Apache-2.0 certifier for agent skills (SKILL.md), MCP servers and AGENTS.md/CLAUDE.md rulesets. Runs in the publisher's GitHub Actions, checks provenance, a digest-pinned policy, 22 prompt-injection and malware rules and the artifact's own tests, then signs the result keylessly with Sigstore into the public Rekor log. Anyone can verify with `npx @workrr-trust/certify verify`._
 
 ## Agentic AI Security Skills
 
