@@ -174,6 +174,7 @@ If you want to contribute, create a PR or contact me [@ottosulin](https://mastod
 * [AIMap](https://github.com/BishopFox/aimap) - _Internet-scale discovery and security testing platform for exposed AI agent infrastructure. Queries Shodan for MCP servers, Ollama instances, vLLM/LiteLLM proxies, and more — then fingerprints, scores risk, and launches protocol-specific attack suites with real-time streaming results._
 * [Humanbound](https://github.com/humanbound/humanbound) - _Open-source CLI that sends LLM-generated adversarial attacks to an agent's HTTP endpoint and scores the results against OWASP LLM Top 10, OWASP Agentic Top 10, NIST, and EU AI Act mappings._
 * [Agentic Chaos](https://github.com/RicoKomenda/agentic-chaos) - _Security chaos engineering for AI agents and LLM apps: injects reproducible faults (tool failures, prompt injection, MCP rug pulls, guardrail outages) and verifies security and resilience invariants still hold._
+* [morse-redteam](https://github.com/askmorse/morse-redteam) - _MIT, zero-dependency CLI that red-teams an AI agent by what it does with its tools, not only what it says: attacks written for the agent's own prompt, tools and rules; tool calls recorded, never executed; deterministic checks for leaked secrets, forbidden tools and out-of-limit arguments before a judge scores each transcript. SARIF output, CI exit codes, promptfoo export._
 
 ### AI-Assisted Offensive Security
 * [PentestGPT](https://github.com/GreyDGL/PentestGPT) - _A GPT-empowered penetration testing tool_
@@ -200,6 +201,7 @@ If you want to contribute, create a PR or contact me [@ottosulin](https://mastod
 * [DeepZero](https://github.com/416rehman/DeepZero) - _MIT-licensed Windows driver research framework combining Ghidra decompilation, static analysis, and optional LLM assessment in resumable YAML pipelines._
 * [Xalgorix](https://github.com/xalgorix/xalgorix) - _Autonomous, black-box AI pentester for web apps and APIs. Works through a 22-phase methodology, exploits each finding, then has an independent verifier re-test it before reporting. Apache-2.0; runs with your own LLM key or local models via Ollama._
 * [Nebula](https://github.com/berylliumsec/nebula) - _AI-powered penetration testing assistant that automates reconnaissance, vulnerability discovery, and exploitation workflows._
+* [Morse](https://trymorse.ai/inference?src=gh-awesome-ai-security) - _Private, OpenAI-compatible inference API whose catalog leads with uncensored open-weight models (GLM, DeepSeek, Kimi) with tool calling. Works as the model backend for agentic pentest tools such as PentAGI and Strix: test, monitor, and defend your systems without safety filters blocking real security work._
 
 ### Steganography & Covert Channels
 * [ST3GG](https://github.com/elder-plinius/ST3GG) - _All-in-one steganography suite with multi-layer encoding, image and audio steganography, and steganalysis tools for detecting hidden data in AI-generated media._
