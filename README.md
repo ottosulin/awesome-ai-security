@@ -306,6 +306,7 @@ Live rankings of how models and agents perform on security work. Unlike the benc
 * [E2B](https://github.com/e2b-dev/E2B) - _Open-source secure sandboxed cloud environments for running AI-generated code. Provides isolated execution with filesystem, network, and process controls_
 * [AsItIs](https://github.com/Katta041/asitis-agent-tools) - _Read-only linter for agent instruction files (CLAUDE.md, AGENTS.md, SKILL.md, Cursor rules) that flags hidden instructions, invisible characters and over-broad permissions in agent settings. Ships as a CLI, MCP server and GitHub Action with SARIF._
 
+* [taintd (agent-taint & agent-gate)](https://github.com/darkobas2/agent-taint) - _Deterministic <5ms Rust session taint-tracking and egress guard for AI coding agents (Claude Code, Cursor, VS Code Copilot, Antigravity, OpenCode) with zero daemon, proxy, or LLM. Blocks credential reads, vault CLIs, persistence edits, and untrusted egress after untrusted input (plus reverse-trifecta secret-first chains), includes an OS kernel sandbox (`bwrap` / Seatbelt), and pairs with `agent-gate` for BLAKE3 + GPG/SSH-signed repo configs. MIT OR Apache-2.0. ([taintd.dev](https://taintd.dev))_
 ### MCP Security
 * [Awesome-MCP-Security](https://github.com/Puliczek/awesome-mcp-security) - _Everything you need to know about Model Context Protocol (MCP) security._
 * [secure-mcp-gateway](https://github.com/enkryptai/secure-mcp-gateway) - _This Secure MCP Gateway is built with authentication, automatic tool discovery, caching, and guardrail enforcement._
