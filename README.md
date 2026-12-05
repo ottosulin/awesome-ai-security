@@ -373,6 +373,7 @@ Live rankings of how models and agents perform on security work. Unlike the benc
 * [OWASP AIBOM](https://github.com/OWASP/owasp-aibom) - _AI Bill of Materials_
 * [Trusera ai-bom](https://github.com/Trusera/ai-bom) - _AI Bill of Materials — discover every AI agent, model, and API in your infrastructure_
 * [model-transparency](https://github.com/sigstore/model-transparency) - _Sigstore-based tooling for signing and verifying ML model provenance, enabling supply chain integrity for AI artifacts_
+* [llm-api-purity-check](https://github.com/yiios/llm-api-purity-check) - _Zero-dependency MIT Node.js CLI (and agentskills.io-compatible skill) for auditing third-party LLM API proxies and gateways locally with no key upload: checks for hidden or conditional prompt injection, OpenAI Responses instruction and tool tampering, model substitution via 38-model 1-355 numerical fingerprinting, Anthropic Thinking signature forgery, broken Prompt Caching, and output-token billing inflation._
 
 ## Agentic AI Security Skills
 
