@@ -321,6 +321,8 @@ Live rankings of how models and agents perform on security work. Unlike the benc
 * [Preloop](https://github.com/preloop/preloop) - _Open-source AI agent control plane and software factory: every tool and model call allowed, denied or held for a human, budgeted and recorded, and agents run from tickets, webhooks and CI in hosted containers or on your own runners, landing work as pull requests. Apache-2.0._
 * [TrustedMCP Registry Watch](https://trustedmcp.io/registry) - _Checks the official MCP Registry each night against OSV (incl. GitHub advisories) and NVD, and flags packages with a reported vulnerability and whether the version the registry lists is affected._
 * [mcp-shield](https://github.com/riseandignite/mcp-shield) - _Security scanner for MCP server configurations that detects prompt injection risks and tool poisoning patterns_
+* [MCPGuard](https://github.com/dingrui19961202-web/mcpguard-vsx) - _100% local VS Code / Cursor / Windsurf / Open VSX security scanner for `mcp.json`, `.cursorrules`, `CLAUDE.md`, and `SKILL.md` that flags prompt injection, invisible Unicode Tag/BiDi Trojan Source smuggling, dangerous shell/RCE configs, and hardcoded API secrets._
+* [RulesGuard](https://github.com/dingrui19961202-web/rulesguard-vsx) - _Local-first IDE linter for AI coding-agent instruction files (`.cursorrules`, `.mdc`, `CLAUDE.md`, `AGENTS.md`, `SKILL.md`, `copilot-instructions.md`) detecting hidden Unicode instructions, credential exfiltration directives, and 1-click invisible character stripping._
 
 ### Model & Artifact Scanning
 * [modelscan](https://github.com/protectai/modelscan) - _ModelScan is an open source project from Protect AI that scans models to determine if they contain unsafe code._
