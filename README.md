@@ -369,6 +369,7 @@ Live rankings of how models and agents perform on security work. Unlike the benc
 * [Presidio](https://github.com/data-privacy-stack/presidio) - _Context-aware PII detection, redaction, masking, and anonymization framework for text, images, and structured data with customizable NLP and rule-based recognizers_
 * [Where Do My Prompts Go?](https://rebuildlab.github.io/where-do-my-prompts-go/) - _Sourced tracker of training defaults, retention, zero data retention, regions and HIPAA BAAs for 25 AI tools and APIs. Each value quotes the vendor's own policy page; JSON and CSV export._
 * [ML Privacy Meter](https://github.com/privacytrustlab/ml_privacy_meter) - _Tool for auditing ML model privacy by quantifying vulnerability to membership inference and data reconstruction attacks_
+* [PII Shield](https://zidliu11-ops.github.io/pii-shield/) - _Zero-network single-file HTML browser workbench for reversible PII pseudonymization before pasting text or files (.txt/.md/.csv/.json/.log) into LLMs, with one-click restoration on replies. Combines checksum validators (Chinese ID ISO 7064 Mod 11-2, Luhn bank cards, GB 32100 Mod-31 business tax IDs), phone/email/IPv4/API-key patterns, and custom allow/blocklists with no external scripts or uploads. MIT._
 
 ### Data & Supply Chain Security
 * [datasig](https://github.com/trailofbits/datasig) - _Dataset fingerprinting for AIBOM_
