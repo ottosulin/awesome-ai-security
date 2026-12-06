@@ -265,6 +265,8 @@ Live rankings of how models and agents perform on security work. Unlike the benc
 * [amagi-sniff](https://github.com/amagilabs/amagi-sniff) - _Finds text hidden from people but readable by AI in PDF, Word, PowerPoint, HTML and Markdown files, including Unicode tag smuggling. Local, no model._
 * [newmean-pii](https://github.com/newmean-ai/pii) - _Detects and masks PII in the browser (WebAssembly) or on the device before text reaches an LLM, with 2.6 to 15.5 MB models for 54 languages; packages for npm, PyPI, iOS, Android, Flutter and Rust. Apache-2.0._
 
+* [Dexmond SDK & MCP Server](https://github.com/Dexmond-Technologies/dexmond-sdk) - _Zero-dependency TypeScript/Python SDKs, middleware (Express/Next.js/FastAPI/Vercel AI), and 34-tool annotated MCP server (MCP 2025-06-18, incl. MCP tool-poisoning auditor) for prompt-injection defense, 62-detector secret/PII DLP redaction, 17-CWE code review, SQL/RLS auditing, SBOM/DPI analysis, and permission-gated loopback security/device bridges. MIT licensed._
+
 ### Agent Runtime Security & Sandboxing
 * [OpenShell](https://github.com/NVIDIA/OpenShell) - _OpenShell is the safe, private runtime for autonomous AI agents. It provides sandboxed execution environments governed by declarative YAML policies that prevent unauthorized file access, data exfiltration, and uncontrolled network activity._
 * [OpenSandbox](https://github.com/opensandbox-group/OpenSandbox) - _Secure, Fast, and Extensible Sandbox runtime for AI agents. Multi-language SDKs, Docker/Kubernetes runtimes, gVisor/Kata Containers/Firecracker isolation. CNCF Landscape project._
