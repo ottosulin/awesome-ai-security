@@ -264,6 +264,7 @@ Live rankings of how models and agents perform on security work. Unlike the benc
 * [jes](https://github.com/everafterlabs/jes) - _Open-source guardrails for AI agents powered by decision models like Jev; checks prompts, retrieved content, tool calls and responses for prompt injection, jailbreaks and secret/PII leaks._
 * [amagi-sniff](https://github.com/amagilabs/amagi-sniff) - _Finds text hidden from people but readable by AI in PDF, Word, PowerPoint, HTML and Markdown files, including Unicode tag smuggling. Local, no model._
 * [newmean-pii](https://github.com/newmean-ai/pii) - _Detects and masks PII in the browser (WebAssembly) or on the device before text reaches an LLM, with 2.6 to 15.5 MB models for 54 languages; packages for npm, PyPI, iOS, Android, Flutter and Rust. Apache-2.0._
+* [Open Agentic Guard](https://github.com/xgbtxy/open-agentic-guard) - _Zero-dependency browser and Node.js guardrail that scans untrusted web text, tool responses and cross-site agent manifests for BiDi overrides, invisible Unicode tag smuggling, zero-width split tokens and indirect prompt injection before delegation, binding each verdict to a SHA-256 policy receipt. MIT._
 
 ### Agent Runtime Security & Sandboxing
 * [OpenShell](https://github.com/NVIDIA/OpenShell) - _OpenShell is the safe, private runtime for autonomous AI agents. It provides sandboxed execution environments governed by declarative YAML policies that prevent unauthorized file access, data exfiltration, and uncontrolled network activity._
