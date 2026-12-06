@@ -375,6 +375,7 @@ Live rankings of how models and agents perform on security work. Unlike the benc
 * [OWASP AIBOM](https://github.com/OWASP/owasp-aibom) - _AI Bill of Materials_
 * [Trusera ai-bom](https://github.com/Trusera/ai-bom) - _AI Bill of Materials — discover every AI agent, model, and API in your infrastructure_
 * [model-transparency](https://github.com/sigstore/model-transparency) - _Sigstore-based tooling for signing and verifying ML model provenance, enabling supply chain integrity for AI artifacts_
+* [globalvisions-compliance-action](https://github.com/lrnzsp/globalvisions-compliance-action) - _Open-source GitHub Action for EU Cyber Resilience Act (CRA) supply-chain auditing (OSV.dev CVE scanning across package manifests and CycloneDX 1.5 SBOM workflows) and AI agent readiness (`llms.txt` / `agent-card.json`) checks in CI/CD. MIT._
 
 ## Agentic AI Security Skills
 
