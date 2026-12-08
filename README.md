@@ -50,6 +50,7 @@ If you want to contribute, create a PR or contact me [@ottosulin](https://mastod
 * [NCSC Guidelines for Secure AI System Development](https://www.ncsc.gov.uk/collection/guidelines-secure-ai-system-development) - _Practical guidelines co-authored by NCSC (UK) and CISA for secure AI development, covering design, development, deployment, and operation._
 * [CoSAI – Preparing Defenders for a Changing Cybersecurity Landscape](https://github.com/cosai-oasis/ws2-defenders) - _Coalition for Secure AI workstream preparing defenders for AI-era threats._
 * [Prompt Injection Defenses](https://github.com/tldrsec/prompt-injection-defenses) - _Comprehensive collection of every practical and proposed defense against prompt injection._
+* [OWASP State of Agentic AI Security and Governance](https://genai.owasp.org/resource/state-of-agentic-ai-security-and-governance-1-0/) - _Comprehensive view of frameworks, governance models, and global regulatory standards for securing autonomous AI systems._
 
 ### Courses, Labs & CTFs
 * [Memory Poisoning Lab](https://github.com/RishabhPande/memory-poison-lab) - _Local Python teaching lab for memory poisoning, defense and repair, using synthetic data and a scripted agent._
@@ -166,6 +167,7 @@ If you want to contribute, create a PR or contact me [@ottosulin](https://mastod
 * [claude-secure-coding-rules](https://github.com/TikiTribe/claude-secure-coding-rules) - _Open-source security rules that guide Claude Code to generate secure code by default._
 * [DeepTeam](https://github.com/confident-ai/deepteam) - _LLM red teaming framework with 40+ attack methods including prompt injection, jailbreaking, and RAG poisoning. Integrates with CI/CD pipelines._
 * [PoisonedRAG](https://github.com/sleeepeer/PoisonedRAG) - _Knowledge Corruption Attacks to Retrieval-Augmented Generation (USENIX Security 2025)._
+* [Visual Adversarial Examples](https://github.com/Unispac/Visual-Adversarial-Examples-Jailbreak-Large-Language-Models) - _Optimizes a single visual adversarial image that jailbreaks aligned vision-language models such as MiniGPT-4, InstructBLIP and LLaVA, with code for constrained and unconstrained attacks (AAAI 2024, Oral)._
 
 ### Agentic AI & MCP Attack Tools
 * [RAMPART](https://github.com/microsoft/RAMPART) - _pytest-native safety and security testing framework for agentic AI applications._
@@ -210,6 +212,7 @@ If you want to contribute, create a PR or contact me [@ottosulin](https://mastod
 * [jailbreakbench](https://github.com/JailbreakBench/jailbreakbench) - _JailbreakBench: An Open Robustness Benchmark for Jailbreaking Language Models [NeurIPS 2024 Datasets and Benchmarks Track]_
 * [AgentDojo](https://github.com/ethz-spylab/agentdojo) - _A Dynamic Environment to Evaluate Attacks and Defenses for LLM Agents._
 * [AIRTBench](https://github.com/dreadnode/AIRTBench-Code) - _Code Repository for: AIRTBench: Measuring Autonomous AI Red Teaming Capabilities in Language Models_
+* [Sec-ACE](https://github.com/cisco-foundation-ai/Sec-ACE) - _Cisco Foundation AI's 1,294-environment benchmark of LLM agents on live cyber work: CTF, CVE exploitation, SOC/DFIR defense and GHSA patching, with offensive tasks graded by exact flag capture and defense by checked investigation answers._
 * [HackingBuddyGPT benchmark dataset](https://github.com/ipa-lab/benchmark-privesc-linux) - _Benchmark dataset for automated pentesting_
 * [AgentDoG](https://github.com/AI45Lab/AgentDoG) - _AgentDoG is a risk-aware evaluation and guarding framework for autonomous agents. It focuses on trajectory-level risk assessment, aiming to determine whether an agent's execution trajectory contains safety risks under diverse application scenarios._
 * [AICGSecEval](https://github.com/Tencent/AICGSecEval) - _Tencent's comprehensive evaluation benchmark for AI code generation security, covering 10 CWE categories with automated test harness_
@@ -304,7 +307,9 @@ Live rankings of how models and agents perform on security work. Unlike the benc
 * [Weir](https://github.com/IdoGol24/weir) - _Finds API keys an AI agent leaks: plants fake keys, runs the agent's own flows offline and reports every span, log, console line or request a key reached, with a leak, clean or incomplete verdict. For Claude Code, a status line, session audit and optional PostToolUse redaction hook track your real keys by keyed fingerprint, never by value. Apache-2.0._
 * [E2B](https://github.com/e2b-dev/E2B) - _Open-source secure sandboxed cloud environments for running AI-generated code. Provides isolated execution with filesystem, network, and process controls_
 * [AsItIs](https://github.com/Katta041/asitis-agent-tools) - _Read-only linter for agent instruction files (CLAUDE.md, AGENTS.md, SKILL.md, Cursor rules) that flags hidden instructions, invisible characters and over-broad permissions in agent settings. Ships as a CLI, MCP server and GitHub Action with SARIF._
-* [orno](https://github.com/DoctorMozg/orno) - _Rust CLI and GitHub Action that runs LLM agent loops in CI under a YAML contract: max iterations, allowed tools, mutation and network/domain limits, token and tool-call budgets. The agent is killed on a breach, events are NDJSON, and every LLM call is recorded for exact replay. AGPL-3.0._
+* [prefix-safe-json](https://github.com/canblmz1/prefix-safe-json) - _Fail-closed check for streamed LLM tool calls: refuses a call whose arguments were cut off by a token limit or a dropped stream, or that fail their schema, before the tool runs. Guards for the Vercel AI SDK, OpenAI, Anthropic, Gemini, OpenRouter and LangChain.js on npm, and for LangChain/LangGraph on PyPI. MIT OR Apache-2.0._
+* [Passlet](https://github.com/ParetoSecurity/passlet) - _Short-lived, scoped GitHub credentials for coding agents. The agent requests named repositories and permissions, a person approves each new grant with Touch ID on a Mac, and the agent receives a GitHub token for git and gh that typically expires in eight hours. Parent tokens, refresh tokens and client secrets stay in the Mac's user-presence-protected Keychain. Agents can run on the same Mac or on Linux over a forwarded SSH socket or Tailscale. Audit log without credentials, Claude Code and Codex plugins. MIT._
+* [orno](https://github.com/DoctorMozg/orno) - _Runtime for JavaScript agent workflows that enforces tool permissions, filesystem and network limits, and token and cost budgets. It logs denied calls and replays recorded runs offline. AGPL-3.0-only._
 
 ### MCP Security
 * [Awesome-MCP-Security](https://github.com/Puliczek/awesome-mcp-security) - _Everything you need to know about Model Context Protocol (MCP) security._
@@ -352,6 +357,7 @@ Live rankings of how models and agents perform on security work. Unlike the benc
 * [Agentic Attack Detections](https://github.com/ThreatDefence/agentic-attack-detections) - _Detection rules, hunting queries and indicators for AI agent attack frameworks (ARTEX, Cairn, PentAGI, HexStrike, CyberStrikeAI, Strix, Hermes Agent, Agent Zero) in KQL, Sigma, Suricata, Zeek and YARA, built from source code review and public reporting._
 * [Project Quarry](https://github.com/cisco-ai-defense/project-quarry) - _Detection DSL and engine from Cisco AI Defense for scanning agent conversations: rules over messages, tool calls, tool results and event order compiled to finite-state automata, with optional model scoring, witness evidence and explain output. Alpha, Apache-2.0._
 * [cvENGINE](https://github.com/hevnsnt/CVEngine) - _AI-assisted vulnerability management: matches every new CVE to your internet-facing hosts, proves it with read-only checks, and lets AI triage the evidence on your own key or a local model._
+* [secfoo](https://github.com/secfoo-com/secfoo) - _Security-review CLI that runs the coding agent you already use (Claude Code, Codex, Copilot, Cursor, Gemini CLI) or your own LLM API key through SAST, SCA reachability, secret scanning, threat modeling and architecture review, with Confluence and Jira design docs as MCP context and SARIF output for CI._
 
 ### Privacy & Confidential Computing
 * [Python Differential Privacy Library](https://github.com/OpenMined/PyDP)
