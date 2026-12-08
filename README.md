@@ -324,6 +324,7 @@ Live rankings of how models and agents perform on security work. Unlike the benc
 * [Preloop](https://github.com/preloop/preloop) - _Open-source AI agent control plane and software factory: every tool and model call allowed, denied or held for a human, budgeted and recorded, and agents run from tickets, webhooks and CI in hosted containers or on your own runners, landing work as pull requests. Apache-2.0._
 * [TrustedMCP Registry Watch](https://trustedmcp.io/registry) - _Checks the official MCP Registry each night against OSV (incl. GitHub advisories) and NVD, and flags packages with a reported vulnerability and whether the version the registry lists is affected._
 * [mcp-shield](https://github.com/riseandignite/mcp-shield) - _Security scanner for MCP server configurations that detects prompt injection risks and tool poisoning patterns_
+* [StackGuard](https://github.com/oriancy/stackguard) - _Zero-upload static security linter for MCP server configs (`mcp.json`), n8n AI workflows, Docker Compose, and Caddy/Traefik proxies with 18 dedicated MCP rules (tool poisoning, unpinned npx/uvx, hardcoded secrets, host path exposure), SARIF 2.1.0 output, CLI, and Open VSX IDE extension. MIT licensed core._
 
 ### Model & Artifact Scanning
 * [modelscan](https://github.com/protectai/modelscan) - _ModelScan is an open source project from Protect AI that scans models to determine if they contain unsafe code._
