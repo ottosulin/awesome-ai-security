@@ -394,6 +394,8 @@ Live rankings of how models and agents perform on security work. Unlike the benc
 * [reverse-skill](https://github.com/zhaoxuya520/reverse-skill) - _Cybersecurity skill router for AI coding clients (Claude Code, Codex, Cursor, OpenCode). Routes APK/binary/JS reverse engineering, pentest, malware, CTF, and firmware tasks to the right methodology with 43 routing rules, on-demand toolchain bootstrap, and a 173-case routing benchmark._
 * [grcskills](https://github.com/better-isms/grcskills) - _Open Agent Skills library ([grcskills.com](https://grcskills.com/)) of 60 GRC skills for AI agents (Claude Code, Codex, Cursor): gap assessments, statements of applicability, risk registers, audit prep, evidence, vendor reviews, policies, privacy, AI governance (ISO 42001, EU AI Act, NIS 2, SOC 2), and incident/continuity work. Skills draft and prepare; human judgment stays with the practitioner._
 
+* [nib Bug-Bounty Skills](https://github.com/getnib/nib/tree/main/plugins/bug-bounty) - _Proof-gated vulnerability research and bug bounty skill pack for single-tool (`bash`) AI agents: scope pinning, attack-surface mapping, parallel swarm triage, adversarial refutation, design-history checks, caller-impact tracing, and mandatory failing-PoC verification._
+
 ## Security-Focused AI Models
 
 * [VulnLLM-R-7B](https://huggingface.co/UCSB-SURFI/VulnLLM-R-7B) - _Specialized reasoning LLM for vulnerability detection. Uses Chain-of-Thought reasoning to analyze data flow, control flow, and security context. Outperforms Claude-3.7-Sonnet and CodeQL on vulnerability detection benchmarks. Only 7B parameters making it efficient and fast._
