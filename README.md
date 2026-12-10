@@ -324,6 +324,7 @@ Live rankings of how models and agents perform on security work. Unlike the benc
 * [schemagate](https://github.com/ashishsinha1602/schemagate) - _MCP server and Python library that filters a text-to-SQL schema by the caller's permissions, so restricted tables and columns never reach the model, and refuses generated SQL that reads them. AC-F1 90.1 on BIRD in the SIGMOD'27 RBAC Text-to-SQL benchmark. Apache-2.0._
 * [Preloop](https://github.com/preloop/preloop) - _Open-source AI agent control plane and software factory: every tool and model call allowed, denied or held for a human, budgeted and recorded, and agents run from tickets, webhooks and CI in hosted containers or on your own runners, landing work as pull requests. Apache-2.0._
 * [TrustedMCP Registry Watch](https://trustedmcp.io/registry) - _Checks the official MCP Registry each night against OSV (incl. GitHub advisories) and NVD, and flags packages with a reported vulnerability and whether the version the registry lists is affected._
+* [AI Code Security Gate](https://github.com/mohedwa1234-rgb/ai-code-security-gate) - _Pre-merge security gate for AI-generated code as a remote MCP server: 51 tools for secret/injection scanning, attestation and a live MCP firewall that blocks poisoned tool calls. MIT-licensed; hosted scans metered, 200 free scans for new keys until 2026-12-31._
 * [mcp-shield](https://github.com/riseandignite/mcp-shield) - _Security scanner for MCP server configurations that detects prompt injection risks and tool poisoning patterns_
 
 ### Model & Artifact Scanning
