@@ -41,6 +41,7 @@ If you want to contribute, create a PR or contact me [@ottosulin](https://mastod
 ### Reading & Guides
 * [OWASP ML TOP 10](https://owasp.org/projects/machine-learning-security-top-ten)
 * [OWASP LLM TOP 10](https://owasp.org/www-project-top-10-for-large-language-model-applications/)
+* [OWASP Top 10 for Agentic Applications 2026](https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/) - _OWASP GenAI Security Project's peer-reviewed top 10 risks for agentic AI systems (ASI01-ASI10), each with example attack scenarios and mitigations._
 * [OWASP AI Exchange](https://owasp.org/projects/ai-exchange)
 * [NIST AIRC](https://airc.nist.gov/Home) - NIST Trustworthy & Responsible AI Resource Center
 * [The MLSecOps Top 10 by Institute for Ethical AI & Machine Learning](https://ethical.institute/security.html)
