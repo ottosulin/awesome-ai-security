@@ -223,6 +223,7 @@ If you want to contribute, create a PR or contact me [@ottosulin](https://mastod
 * [BaxBench](https://github.com/logic-star-ai/baxbench) - _Benchmark for evaluating LLM-generated backend code security — tests whether AI-generated web services contain exploitable vulnerabilities_
 * [auto-pen-bench](https://github.com/lucagioacchini/auto-pen-bench) - _Benchmark for evaluating automated penetration testing agents across network and web application scenarios_
 * [AgentLeak](https://github.com/Privatris/AgentLeak) - _Privacy-leakage benchmark for multi-agent LLM systems (IEEE Access 2026): 7 communication pathways, 1,000 scenarios and 4,979 traces, finding 68.8% inter-agent leakage vs 27.2% in final outputs._ [[Paper]](https://arxiv.org/abs/2602.11510) [[Toolkit]](https://github.com/yagobski/agentleak)
+* [Agent Trap](https://github.com/Bishu00102/agent-trap) - _Public test page for AI browser agents: the agent is given an ordinary task on a fake airline page that hides five prompt-injection traps (secret-key exfiltration, fake login, unrequested booking, links hidden in an HTML comment and in JSON-LD). The server records which harmful actions the agent actually performed and produces an A–F report and an opt-in leaderboard with self-reported agent names. MIT._ [[Live]](https://agent-trap.agent-trap.workers.dev)
 
 ## Model Leaderboards
 
