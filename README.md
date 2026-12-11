@@ -238,6 +238,7 @@ Live rankings of how models and agents perform on security work. Unlike the benc
 * [Cybench](https://cybench.github.io/) - _40 professional-level CTF tasks from four competitions with subtask breakdowns and human first-solve baselines; used by the UK and US AI Safety Institutes in pre-deployment testing._
 * [SecEval](https://xuanwuai.github.io/SecEval/leaderboard.html) - _Cybersecurity knowledge benchmark across nine subdomains (network, vulnerability, memory safety, web, application, cryptography, system, software, pentest) with a public leaderboard._
 * [Vals AI](https://www.vals.ai/benchmarks) - _40 independent domain benchmarks run in-house, cybersecurity alongside legal, finance, tax and healthcare; each board documents its methodology, cost and latency._
+* [Security Refusal Benchmark](https://pentestllm.ai/security-refusal-benchmark) - _PentestLLM's vendor-run benchmark of how often models refuse benign, authorized security requests. Publishes the method, the six-prompt set and per-model engaged, partial and refused counts, and no exploit output._
 
 ### Cross-Domain Aggregators
 * [The Aggregate](https://theaggregate.ai/) - _Fuses 36,000+ public benchmarks into one daily IRT rating, including the Aikido, Wiz, AISI cyber-range and CyberGym boards; every benchmark keeps its own sourced leaderboard page._
