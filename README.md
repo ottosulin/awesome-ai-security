@@ -330,6 +330,7 @@ Live rankings of how models and agents perform on security work. Unlike the benc
 * [TrustedMCP Registry Watch](https://trustedmcp.io/registry) - _Checks the official MCP Registry each night against OSV (incl. GitHub advisories) and NVD, and flags packages with a reported vulnerability and whether the version the registry lists is affected._
 * [mcp-shield](https://github.com/riseandignite/mcp-shield) - _Security scanner for MCP server configurations that detects prompt injection risks and tool poisoning patterns_
 * [Agent Reliability Analyzer](https://github.com/trustabl/agent-reliability-analyzer) - _Deterministic static scanner that inventories agents, tools, subagents and MCP servers in source code (Claude Agent SDK, OpenAI Agents SDK, Google ADK, MCP, LangGraph) and flags reliability and safety gaps, with SARIF output._
+* [Scavenger Security Labs](https://api.leanupjs.org/docs) - _Hosted Streamable HTTP MCP server (`https://api.leanupjs.org/mcp`) and HTTP x402 security scanner ($0.01–$0.05 Base USDC/call) offering 6 deterministic pre-execution tools: `package_supply_chain_check` ($0.01 npm/PyPI OSV & lifecycle hooks), `url_safety_check` ($0.01 SSRF, TLS & prompt injection), `wallet_risk_check` ($0.02), `evm_hook_check` ($0.02), `evm_token_check` ($0.03), and `solana_rug_check` ($0.05)._
 
 ### Model & Artifact Scanning
 * [modelscan](https://github.com/protectai/modelscan) - _ModelScan is an open source project from Protect AI that scans models to determine if they contain unsafe code._
