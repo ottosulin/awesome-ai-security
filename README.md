@@ -412,6 +412,8 @@ Live rankings of how models and agents perform on security work. Unlike the benc
 ### Cybersecurity-Tuned Text Generation
 
 * [ZySec-7B / SecurityLLM](https://huggingface.co/ZySec-AI/SecurityLLM) - _7B cybersecurity-specialized chat model trained for security Q&A, threat analysis, and compliance guidance._
+* [Kimi K3.1 Pro Cyber](https://inference.net/models/kimi-k3-1-pro-cyber/) - _Cybersecurity-tuned Kimi K3.1 Pro model hosted on Inference.net with 1M context, tool calling, vision, reasoning, up to 90% automatic prompt caching, and default Zero Data Retention (ZDR) over OpenAI-compatible (`/v1`) and Anthropic Messages (`/v1/messages`) APIs._
+* [DeepSeek V4.1 Flash 1017 Cyber](https://inference.net/models/deepseek-v4-1-flash-1017-cyber/) - _High-throughput cybersecurity-tuned DeepSeek V4.1 Flash model hosted on Inference.net with 1M context, tool calling, vision, reasoning, automatic prompt caching, and default Zero Data Retention (ZDR) for authorized security workflows and red-team evaluations._
 
 ### Safety Classifiers & Prompt Injection Detection
 
