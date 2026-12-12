@@ -316,6 +316,7 @@ Live rankings of how models and agents perform on security work. Unlike the benc
 * [virtx](https://github.com/brekkylab/virtx) - _Open-source microVM sandbox for AI agents. Each sandbox is a Linux VM with its own kernel, on Linux, macOS (Apple silicon) and Windows 11, with no Docker or daemon and outbound network access you can switch off._
 
 ### MCP Security
+* [money-agent-guard-mcp](https://github.com/mheci/money-agent-guard-mcp) - _Zero-dependency stdio MCP server & [Cloudflare Workers API](https://money-agent-guard-api.cf-fc2.workers.dev) for prompt-injection/jailbreak/unicode-smuggling scanning, SSRF & DNS-rebinding URL guarding, and vault-safe secret redaction._
 * [Awesome-MCP-Security](https://github.com/Puliczek/awesome-mcp-security) - _Everything you need to know about Model Context Protocol (MCP) security._
 * [secure-mcp-gateway](https://github.com/enkryptai/secure-mcp-gateway) - _This Secure MCP Gateway is built with authentication, automatic tool discovery, caching, and guardrail enforcement._
 * [mcp-context-protector](https://github.com/trailofbits/mcp-context-protector) - _context-protector is a security wrapper for MCP servers that addresses risks associated with running untrusted MCP servers, including line jumping, unexpected server configuration changes, and other prompt injection attacks_
