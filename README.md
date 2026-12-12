@@ -269,6 +269,8 @@ Live rankings of how models and agents perform on security work. Unlike the benc
 * [newmean-pii](https://github.com/newmean-ai/pii) - _Detects and masks PII in the browser (WebAssembly) or on the device before text reaches an LLM, with 2.6 to 15.5 MB models for 54 languages; packages for npm, PyPI, iOS, Android, Flutter and Rust. Apache-2.0._
 * [linkpeek](https://github.com/thegruber/linkpeek) - _TypeScript library whose `linkpeek/links` module checks URLs in LLM output before you fetch or render them: matches them against the sources the model was given, blocks exfiltration-shaped URLs (secrets in query strings or paths) without opening a connection, detects soft-404s, and works on a stream._
 
+* [Dexmond SDK & MCP Server](https://github.com/Dexmond-Technologies/dexmond-sdk) - _Zero-dependency TypeScript/Python SDKs, middleware (Express/Next.js/FastAPI/Vercel AI), and 34-tool annotated MCP server (MCP 2025-06-18, incl. MCP tool-poisoning auditor) for prompt-injection defense, 62-detector secret/PII DLP redaction, 17-CWE code review, SQL/RLS auditing, SBOM/DPI analysis, and permission-gated loopback security/device bridges. MIT licensed._
+
 ### Agent Runtime Security & Sandboxing
 * [OpenShell](https://github.com/NVIDIA/OpenShell) - _OpenShell is the safe, private runtime for autonomous AI agents. It provides sandboxed execution environments governed by declarative YAML policies that prevent unauthorized file access, data exfiltration, and uncontrolled network activity._
 * [OpenSandbox](https://github.com/opensandbox-group/OpenSandbox) - _Secure, Fast, and Extensible Sandbox runtime for AI agents. Multi-language SDKs, Docker/Kubernetes runtimes, gVisor/Kata Containers/Firecracker isolation. CNCF Landscape project._
