@@ -52,6 +52,7 @@ If you want to contribute, create a PR or contact me [@ottosulin](https://mastod
 * [CoSAI – Preparing Defenders for a Changing Cybersecurity Landscape](https://github.com/cosai-oasis/ws2-defenders) - _Coalition for Secure AI workstream preparing defenders for AI-era threats._
 * [Prompt Injection Defenses](https://github.com/tldrsec/prompt-injection-defenses) - _Comprehensive collection of every practical and proposed defense against prompt injection._
 * [OWASP State of Agentic AI Security and Governance](https://genai.owasp.org/resource/state-of-agentic-ai-security-and-governance-1-0/) - _Comprehensive view of frameworks, governance models, and global regulatory standards for securing autonomous AI systems._
+* [What AI agents try to do to PLCs](https://ruggedx.si/blog/what-ai-agents-try-to-do-to-plcs.html) - _The industrial-control actions AI agents attempt (writing setpoints, stopping controllers, loading logic, bypassing interlocks) and the controls that stop them: read-only access, a register map, and engineer approval for every change._
 
 ### Courses, Labs & CTFs
 * [Memory Poisoning Lab](https://github.com/RishabhPande/memory-poison-lab) - _Local Python teaching lab for memory poisoning, defense and repair, using synthetic data and a scripted agent._
@@ -268,6 +269,7 @@ Live rankings of how models and agents perform on security work. Unlike the benc
 * [amagi-sniff](https://github.com/amagilabs/amagi-sniff) - _Finds text hidden from people but readable by AI in PDF, Word, PowerPoint, HTML and Markdown files, including Unicode tag smuggling. Local, no model._
 * [newmean-pii](https://github.com/newmean-ai/pii) - _Detects and masks PII in the browser (WebAssembly) or on the device before text reaches an LLM, with 2.6 to 15.5 MB models for 54 languages; packages for npm, PyPI, iOS, Android, Flutter and Rust. Apache-2.0._
 * [linkpeek](https://github.com/thegruber/linkpeek) - _TypeScript library whose `linkpeek/links` module checks URLs in LLM output before you fetch or render them: matches them against the sources the model was given, blocks exfiltration-shaped URLs (secrets in query strings or paths) without opening a connection, detects soft-404s, and works on a stream._
+* [ruggedx Prompt Check](https://ruggedx.si/prompt-check.html) - _Free browser check of a prompt, document or tool result for prompt injection, jailbreaks and adversarial suffixes, with secrets and personal data masked; the text is not stored. Hosted service, not open source._
 
 ### Agent Runtime Security & Sandboxing
 * [OpenShell](https://github.com/NVIDIA/OpenShell) - _OpenShell is the safe, private runtime for autonomous AI agents. It provides sandboxed execution environments governed by declarative YAML policies that prevent unauthorized file access, data exfiltration, and uncontrolled network activity._
@@ -339,6 +341,7 @@ Live rankings of how models and agents perform on security work. Unlike the benc
 * [medusa](https://github.com/Pantheon-Security/medusa) - _AI-first security scanner with 74+ analyzers, 180+ AI agent security rules, intelligent false positive reduction. Supports all languages. CVE detection for React2Shell, mcp-remote RCE._
 * [julius](https://github.com/praetorian-inc/julius) - _LLM service fingerprinting tool for security professionals. Detects 32+ AI services (Ollama, vLLM, LiteLLM, Hugging Face TGI, etc.) during penetration tests and attack surface discovery. Uses HTTP-based service fingerprinting to identify server infrastructure._
 * [a2a-scanner](https://github.com/cisco-ai-defense/a2a-scanner) - _Scan A2A agents for potential threats and security issues_
+* [ruggedx Model Lookup](https://ruggedx.si/model-scanner.html) - _Free web lookup of scan results for Hugging Face models: unsafe pickle code, chat templates that fetch URLs or hide triggers, and programs disguised as model files. Hosted service, not open source._
 
 ### AI-Assisted Defensive Security
 * [Claude Code Security Review](https://github.com/anthropics/claude-code-security-review) - _An AI-powered security review GitHub Action using Claude to analyze code changes for security vulnerabilities._
