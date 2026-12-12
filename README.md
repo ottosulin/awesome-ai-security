@@ -330,6 +330,7 @@ Live rankings of how models and agents perform on security work. Unlike the benc
 * [TrustedMCP Registry Watch](https://trustedmcp.io/registry) - _Checks the official MCP Registry each night against OSV (incl. GitHub advisories) and NVD, and flags packages with a reported vulnerability and whether the version the registry lists is affected._
 * [mcp-shield](https://github.com/riseandignite/mcp-shield) - _Security scanner for MCP server configurations that detects prompt injection risks and tool poisoning patterns_
 * [Agent Reliability Analyzer](https://github.com/trustabl/agent-reliability-analyzer) - _Deterministic static scanner that inventories agents, tools, subagents and MCP servers in source code (Claude Agent SDK, OpenAI Agents SDK, Google ADK, MCP, LangGraph) and flags reliability and safety gaps, with SARIF output._
+* [StackGuard](https://github.com/oriancy/stackguard) - _Zero-upload static AST security linter for MCP server configs (`mcp.json`), n8n workflows, Docker Compose, and Caddy/Traefik proxies (25 MIT CLI/IDE rules, 74 rules in the free offline browser checker, plus Pro packs — covering unpinned npx/uvx, hardcoded secrets, host path exposure, and tool-poisoning patterns), SARIF 2.1.0 output, CLI, and Open VSX/VS Code extension. MIT open-core._
 
 ### Model & Artifact Scanning
 * [modelscan](https://github.com/protectai/modelscan) - _ModelScan is an open source project from Protect AI that scans models to determine if they contain unsafe code._
