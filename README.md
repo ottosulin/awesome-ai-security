@@ -91,6 +91,7 @@ If you want to contribute, create a PR or contact me [@ottosulin](https://mastod
 * [NIST AI 600-1 Generative AI Profile](https://doi.org/10.6028/NIST.AI.600-1) - _Companion profile to NIST AI RMF 1.0 with specific risk actions for generative AI systems including unique risks like hallucination, data poisoning, and privacy._
 
 ### Standards & Verification
+* [ai-compliance-as-code](https://github.com/cybrxprt/ai-compliance-as-code) - _Declarative CLI and GitHub Action validating ai-system.yaml manifests against ISO/IEC 42001 Annex A, NIST AI RMF 1.0, and EU AI Act controls with SARIF and Markdown evidence export. MIT licensed._
 * [OWASP AI Security Verification Standard](https://github.com/OWASP/AISVS)
 * [OWASP Agent Name Service](https://genai.owasp.org/resource/agent-name-service-ans-for-secure-al-agent-discovery-v1-0/) - _Domain-anchored identity and discovery for AI agents, now an IETF draft ([draft-narajala-courtney-ansv2](https://datatracker.ietf.org/doc/draft-narajala-courtney-ansv2/)); open-source registry, transparency log and SDKs at [agentnameservice](https://github.com/agentnameservice)._
 * [OWASP Agent Observability Standard](https://aos.owasp.org/)
@@ -316,6 +317,7 @@ Live rankings of how models and agents perform on security work. Unlike the benc
 * [virtx](https://github.com/brekkylab/virtx) - _Open-source microVM sandbox for AI agents. Each sandbox is a Linux VM with its own kernel, on Linux, macOS (Apple silicon) and Windows 11, with no Docker or daemon and outbound network access you can switch off._
 
 ### MCP Security
+* [mcp-audit](https://github.com/cybrxprt/mcp-audit) - _Zero-dependency CLI, SARIF GitHub Action, and VS Code extension auditing MCP configurations and tool schemas for tool poisoning, hardcoded tokens, unpinned packages, and broad scopes. MIT licensed._
 * [Awesome-MCP-Security](https://github.com/Puliczek/awesome-mcp-security) - _Everything you need to know about Model Context Protocol (MCP) security._
 * [secure-mcp-gateway](https://github.com/enkryptai/secure-mcp-gateway) - _This Secure MCP Gateway is built with authentication, automatic tool discovery, caching, and guardrail enforcement._
 * [mcp-context-protector](https://github.com/trailofbits/mcp-context-protector) - _context-protector is a security wrapper for MCP servers that addresses risks associated with running untrusted MCP servers, including line jumping, unexpected server configuration changes, and other prompt injection attacks_
