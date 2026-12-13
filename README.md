@@ -170,6 +170,7 @@ If you want to contribute, create a PR or contact me [@ottosulin](https://mastod
 * [DeepTeam](https://github.com/confident-ai/deepteam) - _LLM red teaming framework with 40+ attack methods including prompt injection, jailbreaking, and RAG poisoning. Integrates with CI/CD pipelines._
 * [PoisonedRAG](https://github.com/sleeepeer/PoisonedRAG) - _Knowledge Corruption Attacks to Retrieval-Augmented Generation (USENIX Security 2025)._
 * [Visual Adversarial Examples](https://github.com/Unispac/Visual-Adversarial-Examples-Jailbreak-Large-Language-Models) - _Optimizes a single visual adversarial image that jailbreaks aligned vision-language models such as MiniGPT-4, InstructBLIP and LLaVA, with code for constrained and unconstrained attacks (AAAI 2024, Oral)._
+* [reviewer-under-attack](https://github.com/ivgenich/reviewer-under-attack) - _An AI pull-request reviewer built on Claude, and a pre-registered test bench that hides prompt injections in pull requests (forged comments, a forged turn budget, tool steering, denial of review, tool-result injection, talking the reviewer out of a real finding) and scores whether the reviewer obeys. Includes a positive control, a $0 bench with stand-in models, and published run records anyone can re-score._
 
 ### Agentic AI & MCP Attack Tools
 * [RAMPART](https://github.com/microsoft/RAMPART) - _pytest-native safety and security testing framework for agentic AI applications._
