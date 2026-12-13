@@ -401,6 +401,9 @@ Live rankings of how models and agents perform on security work. Unlike the benc
 * [grcskills](https://github.com/better-isms/grcskills) - _Open Agent Skills library ([grcskills.com](https://grcskills.com/)) of 60 GRC skills for AI agents (Claude Code, Codex, Cursor): gap assessments, statements of applicability, risk registers, audit prep, evidence, vendor reviews, policies, privacy, AI governance (ISO 42001, EU AI Act, NIS 2, SOC 2), and incident/continuity work. Skills draft and prepare; human judgment stays with the practitioner._
 * [57blocks Security Plugin](https://github.com/57blocks/ai-security-audit) - _Security plugin for Claude Code, Codex and Cursor: secure-coding rules while the agent writes code, diff checks, and full-project audits that run per-domain scanners, re-check each P0/P1 finding adversarially and write P0–P3 reports for web, smart contracts, LLM apps and mobile. Benchmarked against professional audits_
 
+- **[vibe-security-guard](https://github.com/Tomsabay/vibe-security-guard)** — Zero-dependency Python 14-rule pre-launch static security scanner + `SKILL.md` for AI coding agents (Cursor/Claude Code/Codex) catching leaked keys, SQLi, SSRF, wildcard CORS, and missing RLS/JWT auth.
+- **[dialectic-agent-kit](https://github.com/Tomsabay/dialectic-agent-kit)** — Zero-dependency deterministic `±4`-line verbatim code-citation verifier and consensus fast-path router for multi-agent security & bug triage.
+
 ## Security-Focused AI Models
 
 * [VulnLLM-R-7B](https://huggingface.co/UCSB-SURFI/VulnLLM-R-7B) - _Specialized reasoning LLM for vulnerability detection. Uses Chain-of-Thought reasoning to analyze data flow, control flow, and security context. Outperforms Claude-3.7-Sonnet and CodeQL on vulnerability detection benchmarks. Only 7B parameters making it efficient and fast._
