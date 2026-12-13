@@ -314,6 +314,7 @@ Live rankings of how models and agents perform on security work. Unlike the benc
 * [prefix-safe-json](https://github.com/canblmz1/prefix-safe-json) - _Fail-closed check for streamed LLM tool calls: refuses a call whose arguments were cut off by a token limit or a dropped stream, or that fail their schema, before the tool runs. Guards for the Vercel AI SDK, OpenAI, Anthropic, Gemini, OpenRouter and LangChain.js on npm, and for LangChain/LangGraph on PyPI. MIT OR Apache-2.0._
 * [Passlet](https://github.com/ParetoSecurity/passlet) - _Short-lived, scoped GitHub credentials for coding agents. The agent requests named repositories and permissions, a person approves each new grant with Touch ID on a Mac, and the agent receives a GitHub token for git and gh that typically expires in eight hours. Parent tokens, refresh tokens and client secrets stay in the Mac's user-presence-protected Keychain. Agents can run on the same Mac or on Linux over a forwarded SSH socket or Tailscale. Audit log without credentials, Claude Code and Codex plugins. MIT._
 * [virtx](https://github.com/brekkylab/virtx) - _Open-source microVM sandbox for AI agents. Each sandbox is a Linux VM with its own kernel, on Linux, macOS (Apple silicon) and Windows 11, with no Docker or daemon and outbound network access you can switch off._
+* [agent-airlock](https://github.com/sattyamjjain/agent-airlock) - _In-process contract layer for AI agent and MCP tool calls. One decorator adds Pydantic strict validation, strips arguments the tool never declared and returns fix hints the model can retry against. It also runs as a coding-agent hook or in front of an MCP server. Apache-2.0._
 
 ### MCP Security
 * [Awesome-MCP-Security](https://github.com/Puliczek/awesome-mcp-security) - _Everything you need to know about Model Context Protocol (MCP) security._
@@ -330,6 +331,7 @@ Live rankings of how models and agents perform on security work. Unlike the benc
 * [TrustedMCP Registry Watch](https://trustedmcp.io/registry) - _Checks the official MCP Registry each night against OSV (incl. GitHub advisories) and NVD, and flags packages with a reported vulnerability and whether the version the registry lists is affected._
 * [mcp-shield](https://github.com/riseandignite/mcp-shield) - _Security scanner for MCP server configurations that detects prompt injection risks and tool poisoning patterns_
 * [Agent Reliability Analyzer](https://github.com/trustabl/agent-reliability-analyzer) - _Deterministic static scanner that inventories agents, tools, subagents and MCP servers in source code (Claude Agent SDK, OpenAI Agents SDK, Google ADK, MCP, LangGraph) and flags reliability and safety gaps, with SARIF output._
+* [agent-audit-kit](https://github.com/sattyamjjain/agent-audit-kit) - _Offline static security scanner for MCP-connected agent pipelines, with SARIF output, a GitHub Action and a public ledger that maps each covered MCP CVE to the rule that detects it. Apache-2.0._
 
 ### Model & Artifact Scanning
 * [modelscan](https://github.com/protectai/modelscan) - _ModelScan is an open source project from Protect AI that scans models to determine if they contain unsafe code._
