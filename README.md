@@ -331,6 +331,7 @@ Live rankings of how models and agents perform on security work. Unlike the benc
 * [TrustedMCP Registry Watch](https://trustedmcp.io/registry) - _Checks the official MCP Registry each night against OSV (incl. GitHub advisories) and NVD, and flags packages with a reported vulnerability and whether the version the registry lists is affected._
 * [mcp-shield](https://github.com/riseandignite/mcp-shield) - _Security scanner for MCP server configurations that detects prompt injection risks and tool poisoning patterns_
 * [Agent Reliability Analyzer](https://github.com/trustabl/agent-reliability-analyzer) - _Deterministic static scanner that inventories agents, tools, subagents and MCP servers in source code (Claude Agent SDK, OpenAI Agents SDK, Google ADK, MCP, LangGraph) and flags reliability and safety gaps, with SARIF output._
+* [Sangop](https://github.com/sangop-dev/sangop) - _Local Python library (decorator + experimental stdio MCP proxy) for MCP / FastMCP tool servers: replaces Indian identifiers (Aadhaar, PAN, GSTIN, UPI) and secrets in tool results with tokens, blocks write/DDL SQL by default, and keeps a hash-chained, tamper-evident audit log of guarded calls. Alpha, Apache-2.0._
 
 ### Model & Artifact Scanning
 * [modelscan](https://github.com/protectai/modelscan) - _ModelScan is an open source project from Protect AI that scans models to determine if they contain unsafe code._
