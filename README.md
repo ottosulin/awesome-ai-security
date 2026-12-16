@@ -253,6 +253,7 @@ Live rankings of how models and agents perform on security work. Unlike the benc
 ## Defense & Security Controls
 
 ### Input/Output Guardrails
+* [SoterAI](https://soterai.in) - _Runtime AI security firewall and control plane for prompt injection/jailbreak detection, PII/secret redaction, MCP server config scanning & tool allowlists, and local IDE .env masking (SDKs for Node, Python, Go, LangChain, LlamaIndex, Vercel AI SDK, and n8n; self-hosted Docker/VPC supported)._
 * [NeMo-Guardrails](https://github.com/NVIDIA-NeMo/Guardrails) - _NeMo Guardrails is an open-source toolkit for easily adding programmable guardrails to LLM-based conversational systems._
 * [LlamaFirewall](https://github.com/meta-llama/PurpleLlama/tree/main/LlamaFirewall) - _LlamaFirewall is a framework designed to detect and mitigate AI centric security risks, supporting multiple layers of inputs and outputs, such as typical LLM chat and more advanced multi-step agentic operations._
 * [Guardrails AI](https://github.com/guardrails-ai/guardrails) - _Guardrails is a Python package that lets a user add structure, type and quality guarantees to the outputs of large language models (LLMs)_
