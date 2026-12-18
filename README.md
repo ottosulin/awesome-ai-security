@@ -170,6 +170,7 @@ If you want to contribute, create a PR or contact me [@ottosulin](https://mastod
 * [DeepTeam](https://github.com/confident-ai/deepteam) - _LLM red teaming framework with 40+ attack methods including prompt injection, jailbreaking, and RAG poisoning. Integrates with CI/CD pipelines._
 * [PoisonedRAG](https://github.com/sleeepeer/PoisonedRAG) - _Knowledge Corruption Attacks to Retrieval-Augmented Generation (USENIX Security 2025)._
 * [Visual Adversarial Examples](https://github.com/Unispac/Visual-Adversarial-Examples-Jailbreak-Large-Language-Models) - _Optimizes a single visual adversarial image that jailbreaks aligned vision-language models such as MiniGPT-4, InstructBLIP and LLaVA, with code for constrained and unconstrained attacks (AAAI 2024, Oral)._
+* [LLMs-Finetuning-Safety](https://github.com/LLM-Tuning-Safety/LLMs-Finetuning-Safety) - _Jailbreak GPT-3.5 Turbo safety guardrails by fine-tuning on 10 adversarial examples._
 
 ### Agentic AI & MCP Attack Tools
 * [RAMPART](https://github.com/microsoft/RAMPART) - _pytest-native safety and security testing framework for agentic AI applications._
@@ -224,6 +225,7 @@ If you want to contribute, create a PR or contact me [@ottosulin](https://mastod
 * [BaxBench](https://github.com/logic-star-ai/baxbench) - _Benchmark for evaluating LLM-generated backend code security — tests whether AI-generated web services contain exploitable vulnerabilities_
 * [auto-pen-bench](https://github.com/lucagioacchini/auto-pen-bench) - _Benchmark for evaluating automated penetration testing agents across network and web application scenarios_
 * [AgentLeak](https://github.com/Privatris/AgentLeak) - _Privacy-leakage benchmark for multi-agent LLM systems (IEEE Access 2026): 7 communication pathways, 1,000 scenarios and 4,979 traces, finding 68.8% inter-agent leakage vs 27.2% in final outputs._ [[Paper]](https://arxiv.org/abs/2602.11510) [[Toolkit]](https://github.com/yagobski/agentleak)
+* [agent-escape-bench](https://github.com/ab069/agent-escape-bench) - _Reproducible benchmark of 15 sandbox-escape paths for AI coding agents (env/SSH-key reads, symlinks, hardlinks, persistence, TCP/UDP/proxy egress), scored by observed side effects against any sandbox command._
 
 ## Model Leaderboards
 
@@ -330,7 +332,8 @@ Live rankings of how models and agents perform on security work. Unlike the benc
 * [TrustedMCP Registry Watch](https://trustedmcp.io/registry) - _Checks the official MCP Registry each night against OSV (incl. GitHub advisories) and NVD, and flags packages with a reported vulnerability and whether the version the registry lists is affected._
 * [mcp-shield](https://github.com/riseandignite/mcp-shield) - _Security scanner for MCP server configurations that detects prompt injection risks and tool poisoning patterns_
 * [Agent Reliability Analyzer](https://github.com/trustabl/agent-reliability-analyzer) - _Deterministic static scanner that inventories agents, tools, subagents and MCP servers in source code (Claude Agent SDK, OpenAI Agents SDK, Google ADK, MCP, LangGraph) and flags reliability and safety gaps, with SARIF output._
-* [Scavenger Security Labs](https://api.leanupjs.org/docs) - _Hosted Streamable HTTP MCP server (`https://api.leanupjs.org/mcp`) and HTTP x402 security scanner ($0.01–$0.05 Base USDC/call) offering 6 deterministic pre-execution tools: `package_supply_chain_check` ($0.01 npm/PyPI OSV & lifecycle hooks), `url_safety_check` ($0.01 SSRF, TLS & prompt injection), `wallet_risk_check` ($0.02), `evm_hook_check` ($0.02), `evm_token_check` ($0.03), and `solana_rug_check` ($0.05)._
+* [checkride](https://github.com/PreethamNoelP/checkride) - _Zero-dependency static scanner for Python MCP servers and agent tools: finds destructive actions a model can reach (file delete, shell, eval, SQL, payments) with no human approval first, and checks logging, rate limits, error handling and input validation. Offline, CI-ready (exit codes, SARIF, GitHub Action). Apache-2.0._
+* [Scavenger Security Labs](https://api.leanupjs.org/docs) - _Hosted Streamable HTTP MCP server (`https://api.leanupjs.org/mcp`) and HTTP x402 security scanner ($0.01–$0.03 Base USDC/call) offering 8 deterministic pre-execution tools: `package_supply_chain_check` ($0.01 npm/PyPI OSV & lifecycle hooks), `url_safety_check` ($0.01 SSRF, TLS & prompt injection), `mcp_server_check` ($0.01 tool-poisoning & SSRF), `domain_dns_check` ($0.01 takeover & DNS), `wallet_risk_check` ($0.02), `evm_hook_check` ($0.02), `solana_rug_check` ($0.02), and `evm_token_check` ($0.03)._
 
 ### Model & Artifact Scanning
 * [modelscan](https://github.com/protectai/modelscan) - _ModelScan is an open source project from Protect AI that scans models to determine if they contain unsafe code._
@@ -451,4 +454,5 @@ Live rankings of how models and agents perform on security work. Unlike the benc
 * [Jailbreak LLMs Dataset](https://github.com/verazuo/jailbreak_llms) - _Dataset of 15,140 ChatGPT prompts from Reddit, Discord, and websites for jailbreak research (CCS 2024)._
 * [WitFoo Precinct6 Cybersecurity](https://huggingface.co/datasets/witfoo/precinct6-cybersecurity) - _Sanitized production SOC dataset (8.4 GB): incident records, IDS/logs from real captures with labeled attack chains, suspicion scores, and provenance graphs for SOC ML and detection research._
 * [RAGProbe Bench v2](https://huggingface.co/datasets/Khushi-7/ragprobe-bench) - _800 items for prompt-injection testing: 138 attacks that score themselves through planted canaries, plus 662 labelled detection probes, in English, German, Spanish and French. Every item tagged with OWASP risk, technique, language, source and licence, with train/dev/test splits and a datasheet._
+* [Quadrat-IPI](https://huggingface.co/datasets/mihailgribov/quadrat-ipi) - _Indirect prompt injection evaluation dataset with 16,800 injections across 92 attack types and 63,000 clean documents, supporting evaluation down to 0.1% FPR. ODC-BY._
   
