@@ -52,6 +52,7 @@ If you want to contribute, create a PR or contact me [@ottosulin](https://mastod
 * [CoSAI – Preparing Defenders for a Changing Cybersecurity Landscape](https://github.com/cosai-oasis/ws2-defenders) - _Coalition for Secure AI workstream preparing defenders for AI-era threats._
 * [Prompt Injection Defenses](https://github.com/tldrsec/prompt-injection-defenses) - _Comprehensive collection of every practical and proposed defense against prompt injection._
 * [OWASP State of Agentic AI Security and Governance](https://genai.owasp.org/resource/state-of-agentic-ai-security-and-governance-1-0/) - _Comprehensive view of frameworks, governance models, and global regulatory standards for securing autonomous AI systems._
+* [Awesome Agent Reliability](https://github.com/swarmproof/awesome-agent-reliability) - _Curated map of agent reliability engineering covering failure taxonomies, prompt-injection defenses, execution sandboxes, eval harnesses, incident databases, and MCP/agentic security standards._
 
 ### Courses, Labs & CTFs
 * [Memory Poisoning Lab](https://github.com/RishabhPande/memory-poison-lab) - _Local Python teaching lab for memory poisoning, defense and repair, using synthetic data and a scripted agent._
