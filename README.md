@@ -206,6 +206,7 @@ If you want to contribute, create a PR or contact me [@ottosulin](https://mastod
 * [DeepZero](https://github.com/416rehman/DeepZero) - _MIT-licensed Windows driver research framework combining Ghidra decompilation, static analysis, and optional LLM assessment in resumable YAML pipelines._
 * [Xalgorix](https://github.com/xalgorix/xalgorix) - _Autonomous, black-box AI pentester for web apps and APIs. Works through a 22-phase methodology, exploits each finding, then has an independent verifier re-test it before reporting. Apache-2.0; runs with your own LLM key or local models via Ollama._
 * [Nebula](https://github.com/berylliumsec/nebula) - _AI-powered penetration testing assistant that automates reconnaissance, vulnerability discovery, and exploitation workflows._
+* [Ocellus](https://github.com/ccobcode/ocellus) - _Self-hosted platform where role-specific LLM agents run black-box tests and source code audits on a shared blackboard, confirm or rule out every hypothesis against live evidence, and have a reviewer re-check findings from a clean context, using captured credentials as pivots across network planes. AGPL-3.0; runs with your own Anthropic or OpenAI-compatible API key._
 
 ### Steganography & Covert Channels
 * [ST3GG](https://github.com/elder-plinius/ST3GG) - _All-in-one steganography suite with multi-layer encoding, image and audio steganography, and steganalysis tools for detecting hidden data in AI-generated media._
