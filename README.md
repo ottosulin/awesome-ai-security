@@ -344,6 +344,7 @@ Live rankings of how models and agents perform on security work. Unlike the benc
 * [a2a-scanner](https://github.com/cisco-ai-defense/a2a-scanner) - _Scan A2A agents for potential threats and security issues_
 
 ### AI-Assisted Defensive Security
+* [Deadfall Shield](https://github.com/alexcarney460-hue/deadfall-shield-action) - _Zero-dependency Strict-ZDR AI PR security auditor GitHub Action and closed-loop sandbox auto-patcher backed by Deadfall-35B-A3B (646/649 DeadfallBench v1, 0.83% InjecAgent ASR, 0.00% CAVR) with Official MCP server (`si.ghostpinelabs/deadfall-security`)._
 * [Claude Code Security Review](https://github.com/anthropics/claude-code-security-review) - _An AI-powered security review GitHub Action using Claude to analyze code changes for security vulnerabilities._
 * [OpenCodeReview](https://github.com/alibaba/open-code-review) - _AI-powered code review CLI from Alibaba with deterministic pipelines + LLM agent, line-level precision, and built-in security rulesets (NPE, thread-safety, XSS, SQL injection)._
 * [deepsec](https://github.com/vercel-labs/deepsec) - _Agent-powered vulnerability scanner by Vercel Labs for finding hard-to-spot issues in large codebases using coding agents. Supports parallel scanning, PR diff review, and CI/CD integration._
