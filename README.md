@@ -385,6 +385,7 @@ Live rankings of how models and agents perform on security work. Unlike the benc
 * [OWASP AIBOM](https://github.com/OWASP/owasp-aibom) - _AI Bill of Materials_
 * [Trusera ai-bom](https://github.com/Trusera/ai-bom) - _AI Bill of Materials — discover every AI agent, model, and API in your infrastructure_
 * [model-transparency](https://github.com/sigstore/model-transparency) - _Sigstore-based tooling for signing and verifying ML model provenance, enabling supply chain integrity for AI artifacts_
+* [AI TrustBOM](https://github.com/resolveinterim/aitrustbom-releases) - _Git-based inventory of the AI used in a codebase, with cited evidence and pull-request approval of changes. Proprietary, free tier._
 
 ## Agentic AI Security Skills
 
