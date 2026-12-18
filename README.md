@@ -334,6 +334,8 @@ Live rankings of how models and agents perform on security work. Unlike the benc
 * [Agent Reliability Analyzer](https://github.com/trustabl/agent-reliability-analyzer) - _Deterministic static scanner that inventories agents, tools, subagents and MCP servers in source code (Claude Agent SDK, OpenAI Agents SDK, Google ADK, MCP, LangGraph) and flags reliability and safety gaps, with SARIF output._
 * [checkride](https://github.com/PreethamNoelP/checkride) - _Zero-dependency static scanner for Python MCP servers and agent tools: finds destructive actions a model can reach (file delete, shell, eval, SQL, payments) with no human approval first, and checks logging, rate limits, error handling and input validation. Offline, CI-ready (exit codes, SARIF, GitHub Action). Apache-2.0._
 
+* [MCP Manifest Guard for VS Code](https://github.com/rxlee123/vscode-mcp-manifest-guard) - _VS Code and Cursor extension that lints a local MCP manifest and diffs it against a baseline, flagging widened scopes, changed tool schemas and removed tools before a client connects. MIT licensed._
+
 ### Model & Artifact Scanning
 * [modelscan](https://github.com/protectai/modelscan) - _ModelScan is an open source project from Protect AI that scans models to determine if they contain unsafe code._
 * [picklescan](https://github.com/mmaitre314/picklescan) - _Security scanner detecting Python Pickle files performing suspicious actions_
