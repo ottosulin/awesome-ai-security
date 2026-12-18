@@ -366,6 +366,7 @@ Live rankings of how models and agents perform on security work. Unlike the benc
 * [Project Quarry](https://github.com/cisco-ai-defense/project-quarry) - _Detection DSL and engine from Cisco AI Defense for scanning agent conversations: rules over messages, tool calls, tool results and event order compiled to finite-state automata, with optional model scoring, witness evidence and explain output. Alpha, Apache-2.0._
 * [cvENGINE](https://github.com/hevnsnt/CVEngine) - _AI-assisted vulnerability management: matches every new CVE to your internet-facing hosts, proves it with read-only checks, and lets AI triage the evidence on your own key or a local model._
 * [secfoo](https://github.com/secfoo-com/secfoo) - _Security-review CLI that runs the coding agent you already use (Claude Code, Codex, Copilot, Cursor, Gemini CLI) or your own LLM API key through SAST, SCA reachability, secret scanning, threat modeling and architecture review, with Confluence and Jira design docs as MCP context and SARIF output for CI._
+* [QuorumProof](https://quorumproof.com/docs/) - _Free read-only Streamable HTTP MCP server (`https://quorumproof.com/mcp`, Official MCP Registry `com.quorumproof/quorumproof-mcp`) and MIT offline SHA-256/Ed25519 evidence verifier CLI ([quorumproof-verify](https://github.com/Quorum-Proof/quorumproof-verify)) for deterministic live domain DNS/DMARC/SPF/CAA/DNSSEC posture audits and release verification._
 
 ### Privacy & Confidential Computing
 * [Python Differential Privacy Library](https://github.com/OpenMined/PyDP)
