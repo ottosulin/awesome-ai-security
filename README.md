@@ -28,6 +28,7 @@ If you want to contribute, create a PR or contact me [@ottosulin](https://mastod
 - [Defense & Security Controls](#defense--security-controls)
   - [Input/Output Guardrails](#inputoutput-guardrails)
   - [Agent Runtime Security & Sandboxing](#agent-runtime-security--sandboxing)
+  - * [Riksu](https://github.com/cookit001/riksu) - Open-source WebAssembly security and governance runtime for AI agents with deterministic prompt-injection defense, runaway budget halts, MCP lockfile verification, and taint-flow tracking. ([Playground](https://cookit001.github.io/riksu/))
   - [MCP Security](#mcp-security)
   - [Model & Artifact Scanning](#model--artifact-scanning)
   - [AI-Assisted Defensive Security](#ai-assisted-defensive-security)
