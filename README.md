@@ -67,6 +67,8 @@ If you want to contribute, create a PR or contact me [@ottosulin](https://mastod
 * [Pwned Labs indirect prompt injection lab](https://pwnedlabs.io/explore/exploit-indirect-prompt-injection-for-azure-access) - _Free hands-on lab: instructions planted in retrieved content take an AI assistant past its trust boundary into Azure storage and deployment credentials. A [direct injection lab](https://pwnedlabs.io/explore/breach-the-perimeter-via-prompt-injection) covers the first step._
 * [VibeHacking](https://github.com/lsszz2100/VibeHacking) - _MIT-licensed security curriculum (75 sections, 500+ chapters, 88 isolated Docker labs) built for AI-assisted study: Claude/Codex/Gemini run inside the repo as a tutor, plus an agent-skills pack, an AI-security section and a browser terminal CTF wargame. Korean-first text with English, Japanese and Chinese READMEs._
 
+* [Kimura Boundary Proof](https://github.com/natalia-minkova/kimura-boundary-proof) - _Reproducible local reference experiments for execution-time authorization revocation, identity and scope binding, and check-to-commit races in agent-tool workflows._
+
 ### Podcasts
 * [MLSecOps podcast](https://community.mlsecops.com/public/collections/mlsecops-podcast)
 * [AI Security Podcast](https://www.aisecuritypodcast.com/)
