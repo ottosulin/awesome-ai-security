@@ -269,6 +269,7 @@ Live rankings of how models and agents perform on security work. Unlike the benc
 * [jes](https://github.com/everafterlabs/jes) - _Open-source guardrails for AI agents powered by decision models like Jev; checks prompts, retrieved content, tool calls and responses for prompt injection, jailbreaks and secret/PII leaks._
 * [amagi-sniff](https://github.com/amagilabs/amagi-sniff) - _Finds text hidden from people but readable by AI in PDF, Word, PowerPoint, HTML and Markdown files, including Unicode tag smuggling. Local, no model._
 * [newmean-pii](https://github.com/newmean-ai/pii) - _Detects and masks PII in the browser (WebAssembly) or on the device before text reaches an LLM, with 2.6 to 15.5 MB models for 54 languages; packages for npm, PyPI, iOS, Android, Flutter and Rust. Apache-2.0._
+* [ORI Guardrail LoRA](https://github.com/chanathepb-netizen/ori-guardrail-lora) - _Clean-room MIT QLoRA safety guardrail adapter for Qwen2.5-7B-Instruct (F1 0.9333, 0% over-refusal on benign trigger prompts, 5.5x faster concise responses) plus a standalone RLVR verifier sandbox covering indirect MCP prompt injection, Thai/ASEAN PDPA, and pre-sign calldata safety._
 * [linkpeek](https://github.com/thegruber/linkpeek) - _TypeScript library whose `linkpeek/links` module checks URLs in LLM output before you fetch or render them: matches them against the sources the model was given, blocks exfiltration-shaped URLs (secrets in query strings or paths) without opening a connection, detects soft-404s, and works on a stream._
 
 ### Agent Runtime Security & Sandboxing
