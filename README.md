@@ -440,6 +440,7 @@ Live rankings of how models and agents perform on security work. Unlike the benc
 * [Llama-3.1-Nemotron Safety Guard 8B v3](https://huggingface.co/nvidia/Llama-3.1-Nemotron-Safety-Guard-8B-v3) - _NVIDIA's multilingual content safety guard model (Llama-3.1-8B base) classifying prompts and responses as safe/unsafe with violated categories from a user-supplied taxonomy. 9 languages supported, 20+ zero-shot._
 * [SecRoBERTa](https://huggingface.co/jackaduma/SecRoBERTa) - _RoBERTa model trained on cybersecurity text for improved performance on security domain tasks._
 * [SecBERT](https://huggingface.co/jackaduma/SecBERT) - _BERT model pre-trained on cybersecurity corpora for security-specific NLP tasks._
+* [CTI-BERT](https://huggingface.co/ibm-research/CTI-BERT) - _IBM Research BERT model tuned on security text for cyber threat intelligence extraction._
 
 ## Datasets
 
