@@ -241,6 +241,7 @@ Live rankings of how models and agents perform on security work. Unlike the benc
 * [Cybench](https://cybench.github.io/) - _40 professional-level CTF tasks from four competitions with subtask breakdowns and human first-solve baselines; used by the UK and US AI Safety Institutes in pre-deployment testing._
 * [SecEval](https://xuanwuai.github.io/SecEval/leaderboard.html) - _Cybersecurity knowledge benchmark across nine subdomains (network, vulnerability, memory safety, web, application, cryptography, system, software, pentest) with a public leaderboard._
 * [Vals AI](https://www.vals.ai/benchmarks) - _40 independent domain benchmarks run in-house, cybersecurity alongside legal, finance, tax and healthcare; each board documents its methodology, cost and latency._
+* [PwnBench by Pwned Labs](https://pwnedlabs.io/pwnbench) - _Pwned Labs runs AI models as offensive security agents in live AWS and Kubernetes environments built new for every attempt; Edition 1 ranks 18 models over 10 scenarios and 540 attempts by score with a 95% interval, full-solve rate and declined attempts, with the data and methodology on [GitHub](https://github.com/pwnedlabs/pwnbench) under CC BY 4.0._
 
 ### Cross-Domain Aggregators
 * [The Aggregate](https://theaggregate.ai/) - _Fuses 36,000+ public benchmarks into one daily IRT rating, including the Aikido, Wiz, AISI cyber-range and CyberGym boards; every benchmark keeps its own sourced leaderboard page._
