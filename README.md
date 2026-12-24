@@ -52,7 +52,7 @@ If you want to contribute, create a PR or contact me [@ottosulin](https://mastod
 * [CoSAI – Preparing Defenders for a Changing Cybersecurity Landscape](https://github.com/cosai-oasis/ws2-defenders) - _Coalition for Secure AI workstream preparing defenders for AI-era threats._
 * [Prompt Injection Defenses](https://github.com/tldrsec/prompt-injection-defenses) - _Comprehensive collection of every practical and proposed defense against prompt injection._
 * [OWASP State of Agentic AI Security and Governance](https://genai.owasp.org/resource/state-of-agentic-ai-security-and-governance-1-0/) - _Comprehensive view of frameworks, governance models, and global regulatory standards for securing autonomous AI systems._
-* [Where You Inject Matters: The Trust Region Effect in LLM Agents](https://arxiv.org/abs/2610.38867) - _Paper on how the placement of an indirect prompt injection in an agent's environment, such as a README or TODO file, changes susceptibility when its content is held fixed._
+* [Where You Inject Matters: The Trust Region Effect in LLM Agents](https://arxiv.org/abs/2610.38867) - _Paper on how the placement of an indirect prompt injection in an agent's environment, such as a README or TODO file, changes susceptibility when its content is held fixed (ICLR 2027)._
 
 ### Courses, Labs & CTFs
 * [Memory Poisoning Lab](https://github.com/RishabhPande/memory-poison-lab) - _Local Python teaching lab for memory poisoning, defense and repair, using synthetic data and a scripted agent._
@@ -230,9 +230,9 @@ If you want to contribute, create a PR or contact me [@ottosulin](https://mastod
 * [agent-escape-bench](https://github.com/ab069/agent-escape-bench) - _Reproducible benchmark of 15 sandbox-escape paths for AI coding agents (env/SSH-key reads, symlinks, hardlinks, persistence, TCP/UDP/proxy egress), scored by observed side effects against any sandbox command._
 * [RedCode](https://github.com/AI-secure/RedCode) - _Benchmark for code agent safety with 4,050 risky code-execution test cases evaluated in Docker and 160 harmful code-generation prompts (NeurIPS 2024)._ [[Paper]](https://arxiv.org/abs/2411.07781)
 * [PolyGuard](https://github.com/AI-secure/PolyGuard) - _Benchmark for guardrail models across eight safety-critical domains, with risks derived from domain-specific safety policies (NeurIPS 2025)._ [[Paper]](https://arxiv.org/abs/2506.19054)
-* [DecodingTrust-Agent Platform (DTap)](https://github.com/AI-secure/DecodingTrust-Agent-Platform) - _Red-teaming platform and benchmark for AI agents, spanning 14 domains and 50+ simulated environments, with an autonomous red-teaming agent._ [[Paper]](https://arxiv.org/abs/2605.04808)
+* [DecodingTrust-Agent Platform (DTap)](https://github.com/AI-secure/DecodingTrust-Agent-Platform) - _Red-teaming platform and benchmark for AI agents, spanning 14 domains and 50+ simulated environments, with an autonomous red-teaming agent (ICLR 2027)._ [[Paper]](https://arxiv.org/abs/2605.04808)
 * [DecodingTrust-Lab](https://decodingtrust-lab.github.io/) - _Red-teaming platform and benchmark for tool-using scientific agents in CBRN domains, serving 113 open-source scientific tools via MCP with a 221-item risk taxonomy._ [[Paper]](https://arxiv.org/abs/2612.14029)
-* [AgentCIScope](https://arxiv.org/abs/2610.19158) - _Platform and benchmark that turns contextual-integrity privacy cases into executable multi-step agent tasks to measure information leakage across 936 tasks._
+* [AgentCIScope](https://arxiv.org/abs/2610.19158) - _Platform and benchmark that turns contextual-integrity privacy cases into executable multi-step agent tasks to measure information leakage across 936 tasks (ICLR 2027)._
 
 ## Model Leaderboards
 
