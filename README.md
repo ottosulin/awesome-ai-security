@@ -171,6 +171,7 @@ If you want to contribute, create a PR or contact me [@ottosulin](https://mastod
 * [PoisonedRAG](https://github.com/sleeepeer/PoisonedRAG) - _Knowledge Corruption Attacks to Retrieval-Augmented Generation (USENIX Security 2025)._
 * [Visual Adversarial Examples](https://github.com/Unispac/Visual-Adversarial-Examples-Jailbreak-Large-Language-Models) - _Optimizes a single visual adversarial image that jailbreaks aligned vision-language models such as MiniGPT-4, InstructBLIP and LLaVA, with code for constrained and unconstrained attacks (AAAI 2024, Oral)._
 * [LLMs-Finetuning-Safety](https://github.com/LLM-Tuning-Safety/LLMs-Finetuning-Safety) - _Jailbreak GPT-3.5 Turbo safety guardrails by fine-tuning on 10 adversarial examples._
+* [Mr Goose](https://github.com/BobPotat0/MrGoose) - _The largest community-maintained tool for red teaming on Gray Swan Arena: an open-source desktop app with everything in one place. An AI agent (Claude Code, an API model or any MCP client) reads a challenge, drafts attempts and fills them into the Arena page in your own Chrome; you review and launch every attempt. It then reads the results back and builds the next attempt on them, and keeps a local library of attempts, results and techniques. Not affiliated with Gray Swan._
 
 ### Agentic AI & MCP Attack Tools
 * [RAMPART](https://github.com/microsoft/RAMPART) - _pytest-native safety and security testing framework for agentic AI applications._
