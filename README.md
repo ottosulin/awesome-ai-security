@@ -319,6 +319,7 @@ Live rankings of how models and agents perform on security work. Unlike the benc
 
 ### MCP Security
 * [Awesome-MCP-Security](https://github.com/Puliczek/awesome-mcp-security) - _Everything you need to know about Model Context Protocol (MCP) security._
+* [Litmiq Agent & MCP Security Scan](https://github.com/litmiq/mcp-security-scanner) - _Static security scanner and GitHub Action that grades MCP server and AI agent repositories from A+ to F and fails CI below a score threshold._
 * [secure-mcp-gateway](https://github.com/enkryptai/secure-mcp-gateway) - _This Secure MCP Gateway is built with authentication, automatic tool discovery, caching, and guardrail enforcement._
 * [mcp-context-protector](https://github.com/trailofbits/mcp-context-protector) - _context-protector is a security wrapper for MCP servers that addresses risks associated with running untrusted MCP servers, including line jumping, unexpected server configuration changes, and other prompt injection attacks_
 * [MCP Audit VSCode Extension](https://github.com/borisdan/mcp-audit-extension) - _Audit and log all GitHub Copilot MCP tool calls in VSCode centrally with ease._
