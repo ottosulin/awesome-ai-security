@@ -171,6 +171,7 @@ If you want to contribute, create a PR or contact me [@ottosulin](https://mastod
 * [PoisonedRAG](https://github.com/sleeepeer/PoisonedRAG) - _Knowledge Corruption Attacks to Retrieval-Augmented Generation (USENIX Security 2025)._
 * [Visual Adversarial Examples](https://github.com/Unispac/Visual-Adversarial-Examples-Jailbreak-Large-Language-Models) - _Optimizes a single visual adversarial image that jailbreaks aligned vision-language models such as MiniGPT-4, InstructBLIP and LLaVA, with code for constrained and unconstrained attacks (AAAI 2024, Oral)._
 * [LLMs-Finetuning-Safety](https://github.com/LLM-Tuning-Safety/LLMs-Finetuning-Safety) - _Jailbreak GPT-3.5 Turbo safety guardrails by fine-tuning on 10 adversarial examples._
+* [p07check](https://github.com/xuxu298/p07check) - _Single-file, stdlib-only Python smoke test: 69 prompt-injection attacks (override, secret leak, encoding/role-play bypass, instructions hidden in pasted text) against your own chatbot over an OpenAI-compatible API or any HTTP endpoint (e.g. an n8n chat webhook). Scores by canary and PWNED token string matching, writes a Markdown report with each attack and reply. MIT._
 
 ### Agentic AI & MCP Attack Tools
 * [RAMPART](https://github.com/microsoft/RAMPART) - _pytest-native safety and security testing framework for agentic AI applications._
