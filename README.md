@@ -97,6 +97,7 @@ If you want to contribute, create a PR or contact me [@ottosulin](https://mastod
 * [AI Verify](https://github.com/aiverify-foundation/aiverify) - _Singapore government-backed AI testing framework and toolkit for verifying AI system properties against governance frameworks._
 * [Agent Control Standard](https://github.com/GenAI-Security-Project/agent-control-standard) - _Open standard for runtime agent control: declarative hooks, policy enforcement, and observability across AI agent frameworks (OWASP GenAI Security Project)._
 * [AARM](https://aarm.dev) - _Cloud Security Alliance specification defining the system category and capabilities for agentic runtime security._
+* [ZTDS (Zero-Trust Data Sanitization)](https://ztds.ai/) - _Open standard for host-local, pre-egress reversible PII and credential tokenization in volatile RAM across LLM, RAG, and MCP workflows; active IETF Internet-Draft ([draft-sibiryakov-ztds-protocol](https://datatracker.ietf.org/doc/draft-sibiryakov-ztds-protocol/)) with open-source CLI/SDK/MCP reference tooling at [moxno/ztds.ai](https://github.com/moxno/ztds.ai)._
 
 ### Taxonomies, Terminology & Risk Databases
 * [NIST AI 100-2e2023](https://csrc.nist.gov/publications/detail/white-paper/2023/03/08/adversarial-machine-learning-taxonomy-and-terminology/draft) - _Adversarial machine learning taxonomy and terminology_
