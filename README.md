@@ -171,6 +171,7 @@ If you want to contribute, create a PR or contact me [@ottosulin](https://mastod
 * [PoisonedRAG](https://github.com/sleeepeer/PoisonedRAG) - _Knowledge Corruption Attacks to Retrieval-Augmented Generation (USENIX Security 2025)._
 * [Visual Adversarial Examples](https://github.com/Unispac/Visual-Adversarial-Examples-Jailbreak-Large-Language-Models) - _Optimizes a single visual adversarial image that jailbreaks aligned vision-language models such as MiniGPT-4, InstructBLIP and LLaVA, with code for constrained and unconstrained attacks (AAAI 2024, Oral)._
 * [LLMs-Finetuning-Safety](https://github.com/LLM-Tuning-Safety/LLMs-Finetuning-Safety) - _Jailbreak GPT-3.5 Turbo safety guardrails by fine-tuning on 10 adversarial examples._
+* [secure-ai-kit-attacks](https://github.com/Sergiobm99/secure-ai-kit-attacks) - _Five attacks (prompt injection, tool abuse, personal data disclosure) to run against your own chatbot through a TypeScript adapter. Checks planted markers and real actions instead of using a judge model, and reports what it could not measure as N/A._
 
 ### Agentic AI & MCP Attack Tools
 * [RAMPART](https://github.com/microsoft/RAMPART) - _pytest-native safety and security testing framework for agentic AI applications._
