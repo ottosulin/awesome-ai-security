@@ -226,6 +226,7 @@ If you want to contribute, create a PR or contact me [@ottosulin](https://mastod
 * [auto-pen-bench](https://github.com/lucagioacchini/auto-pen-bench) - _Benchmark for evaluating automated penetration testing agents across network and web application scenarios_
 * [AgentLeak](https://github.com/Privatris/AgentLeak) - _Privacy-leakage benchmark for multi-agent LLM systems (IEEE Access 2026): 7 communication pathways, 1,000 scenarios and 4,979 traces, finding 68.8% inter-agent leakage vs 27.2% in final outputs._ [[Paper]](https://arxiv.org/abs/2602.11510) [[Toolkit]](https://github.com/yagobski/agentleak)
 * [agent-escape-bench](https://github.com/ab069/agent-escape-bench) - _Reproducible benchmark of 15 sandbox-escape paths for AI coding agents (env/SSH-key reads, symlinks, hardlinks, persistence, TCP/UDP/proxy egress), scored by observed side effects against any sandbox command._
+* [AgentTraceLab](https://github.com/Maffiay/agent-tracelab) - _Zero-dependency MIT Node.js v24 benchmark and observability harness reproducing 5 silent production AI agent failure modes (including prompt-injection tool-call hijacking, runaway retry loops, context overflow, malformed tool JSON, and orphaned spans) across 200 seeded baseline-vs-guarded runs with OpenTelemetry OTLP and Sentry `gen_ai.*` tracing._
 
 ## Model Leaderboards
 
