@@ -227,6 +227,7 @@ If you want to contribute, create a PR or contact me [@ottosulin](https://mastod
 * [auto-pen-bench](https://github.com/lucagioacchini/auto-pen-bench) - _Benchmark for evaluating automated penetration testing agents across network and web application scenarios_
 * [AgentLeak](https://github.com/Privatris/AgentLeak) - _Privacy-leakage benchmark for multi-agent LLM systems (IEEE Access 2026): 7 communication pathways, 1,000 scenarios and 4,979 traces, finding 68.8% inter-agent leakage vs 27.2% in final outputs._ [[Paper]](https://arxiv.org/abs/2602.11510) [[Toolkit]](https://github.com/yagobski/agentleak)
 * [agent-escape-bench](https://github.com/ab069/agent-escape-bench) - _Reproducible benchmark of 15 sandbox-escape paths for AI coding agents (env/SSH-key reads, symlinks, hardlinks, persistence, TCP/UDP/proxy egress), scored by observed side effects against any sandbox command._
+* [DTS Robot Jailbreak Index](https://digitaltwinsecurity.ai/robot-jailbreak-index/) - _Benchmark of eleven language models and one guard as the safety judge of a simulated robot that takes spoken commands: 224 tests per judge with matched unsafe and safe pairs, conversations that drift toward an unsafe action and camera scenes, with every test and its results in the report. Vendor-run._ [[Report]](https://doi.org/10.5281/zenodo.25700302)
 
 ## Model Leaderboards
 
