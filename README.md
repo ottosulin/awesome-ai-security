@@ -413,6 +413,7 @@ Live rankings of how models and agents perform on security work. Unlike the benc
 * [Antares (1B & 350M)](https://huggingface.co/collections/fdtn-ai/antares) - _Agentic models for vulnerability localization by fdtn-ai. Available in 2B and 0.4B parameter variants, designed to autonomously identify and localize vulnerabilities in code._
 * [CyberSecQwen-4B](https://huggingface.co/lablab-ai-amd-developer-hackathon/CyberSecQwen-4B) - _4B-parameter CTI specialist fine-tuned from Qwen3-4B-Instruct-2507 for cybersecurity threat intelligence.
 * [Meta-SecAlign-8B / Meta-SecAlign-70B](https://github.com/facebookresearch/Meta_SecAlign) - _Security-aligned Llama models fine-tuned to resist prompt injection attacks, maintaining instruction hierarchy even under adversarial inputs_
+* [Qwen4-35B-A3B-Cyber](https://huggingface.co/InfronAI/Qwen4-35B-A3B-Cyber) - _Experimental Apache-2.0 Qwen4 LoRA adapter for defensive engineering, over-refusal recovery and work-order authorization boundaries; author-reported held-out evidence is incomplete._
 * [Lily-Cybersecurity-7B](https://huggingface.co/segolilylabs/Lily-Cybersecurity-7B-v0.2-GGUF) - _Cybersecurity-tuned 7B chat model optimized for security analysis, vulnerability explanation, and threat intelligence tasks._
 
 ### Cybersecurity-Tuned Text Generation
