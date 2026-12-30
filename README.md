@@ -99,6 +99,7 @@ If you want to contribute, create a PR or contact me [@ottosulin](https://mastod
 * [Agent Control Standard](https://github.com/GenAI-Security-Project/agent-control-standard) - _Open standard for runtime agent control: declarative hooks, policy enforcement, and observability across AI agent frameworks (OWASP GenAI Security Project)._
 * [AARM](https://aarm.dev) - _Cloud Security Alliance specification defining the system category and capabilities for agentic runtime security._
 
+- [Audital](https://audital.ai/?src=gh_ottosulin_awesome_ai_security&utm_source=audital_acq&utm_medium=ecosystem&utm_campaign=gh_ottosulin_awesome_ai_security#demo) - Read-only runtime verification and Ed25519 signed receipts that catch silent 200 OK API discrepancies across AI agent tool calls.
 ### Taxonomies, Terminology & Risk Databases
 * [NIST AI 100-2e2023](https://csrc.nist.gov/publications/detail/white-paper/2023/03/08/adversarial-machine-learning-taxonomy-and-terminology/draft) - _Adversarial machine learning taxonomy and terminology_
 * [MITRE ATLAS](https://atlas.mitre.org/)
