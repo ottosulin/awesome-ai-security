@@ -388,6 +388,7 @@ Live rankings of how models and agents perform on security work. Unlike the benc
 * [OWASP AIBOM](https://github.com/OWASP/owasp-aibom) - _AI Bill of Materials_
 * [Trusera ai-bom](https://github.com/Trusera/ai-bom) - _AI Bill of Materials — discover every AI agent, model, and API in your infrastructure_
 * [model-transparency](https://github.com/sigstore/model-transparency) - _Sigstore-based tooling for signing and verifying ML model provenance, enabling supply chain integrity for AI artifacts_
+* [SentinelLedger](https://github.com/shuteng8787-sudo/sentinelledger) - _Open-source AI supply-chain vulnerability tracker (30 core PyPI/npm AI packages cross-referenced against OSV/GHSA, CISA KEV, and FIRST EPSS), AI crawler consent ledger (robots.txt/llms.txt/tdmrep.json), and US federal AI/export-control filing monitor. MIT licensed._
 
 ## Agentic AI Security Skills
 
