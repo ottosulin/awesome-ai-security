@@ -229,6 +229,7 @@ If you want to contribute, create a PR or contact me [@ottosulin](https://mastod
 * [agent-escape-bench](https://github.com/ab069/agent-escape-bench) - _Reproducible benchmark of 15 sandbox-escape paths for AI coding agents (env/SSH-key reads, symlinks, hardlinks, persistence, TCP/UDP/proxy egress), scored by observed side effects against any sandbox command._
 
 * [AiEnsured agentest](https://github.com/srpadmanabhuni/agentest) - _Agentic AI Testing platform for deterministic offline CI checks on recorded agent traces (prompt injection in tool outputs, PII leakage in tool arguments, tool loops, and unsupported success claims) with no API keys or LLM judge._
+* [Small & Medium Models Insider Evaluation](https://github.com/samliumay/does_small_to_medium_sized_models_can_act_as_insider) - _Reproducible evaluation of open-weight reasoning models (0.75B–36B) on renamed Agentic Misalignment insider-threat scenarios to test whether smaller local models exhibit blackmail and exfiltration behavior._
 
 ## Model Leaderboards
 
