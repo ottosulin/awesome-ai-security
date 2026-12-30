@@ -227,6 +227,7 @@ If you want to contribute, create a PR or contact me [@ottosulin](https://mastod
 * [auto-pen-bench](https://github.com/lucagioacchini/auto-pen-bench) - _Benchmark for evaluating automated penetration testing agents across network and web application scenarios_
 * [AgentLeak](https://github.com/Privatris/AgentLeak) - _Privacy-leakage benchmark for multi-agent LLM systems (IEEE Access 2026): 7 communication pathways, 1,000 scenarios and 4,979 traces, finding 68.8% inter-agent leakage vs 27.2% in final outputs._ [[Paper]](https://arxiv.org/abs/2602.11510) [[Toolkit]](https://github.com/yagobski/agentleak)
 * [agent-escape-bench](https://github.com/ab069/agent-escape-bench) - _Reproducible benchmark of 15 sandbox-escape paths for AI coding agents (env/SSH-key reads, symlinks, hardlinks, persistence, TCP/UDP/proxy egress), scored by observed side effects against any sandbox command._
+* [Passarch-Bench & Passarch-Wild](https://github.com/passforai/passarch) - _68 paired English and Traditional Chinese agentic safety scenarios (3,264 direct API trials across 4 model families; includes 12 Passarch-SciLit citation workflows) plus an empirical static/AST security audit of 989 SHA-pinned wild MCP servers calibrated with 121 manual precision verifications (CC BY 4.0)._ [[Wild Audit Paper]](https://doi.org/10.5281/zenodo.25784405) [[Benchmark Paper]](https://doi.org/10.5281/zenodo.25668293) [[Dataset]](https://huggingface.co/datasets/PassForAI/passarch-bench)
 
 ## Model Leaderboards
 
@@ -334,6 +335,7 @@ Live rankings of how models and agents perform on security work. Unlike the benc
 * [mcp-shield](https://github.com/riseandignite/mcp-shield) - _Security scanner for MCP server configurations that detects prompt injection risks and tool poisoning patterns_
 * [Agent Reliability Analyzer](https://github.com/trustabl/agent-reliability-analyzer) - _Deterministic static scanner that inventories agents, tools, subagents and MCP servers in source code (Claude Agent SDK, OpenAI Agents SDK, Google ADK, MCP, LangGraph) and flags reliability and safety gaps, with SARIF output._
 * [checkride](https://github.com/PreethamNoelP/checkride) - _Zero-dependency static scanner for Python MCP servers and agent tools: finds destructive actions a model can reach (file delete, shell, eval, SQL, payments) with no human approval first, and checks logging, rate limits, error handling and input validation. Offline, CI-ready (exit codes, SARIF, GitHub Action). Apache-2.0._
+* [Passarch](https://github.com/passforai/passarch) - _Zero-cloud local MCP config auditor, shared-state runtime guard (Claude Code / Cursor hooks + stdio MCP wrapper with RFC 8785 JCS TOFU lockfiles), and browser-local inspector. Apache-2.0; OpenSSF Passing (#18470)._ [[Site]](https://passforai.org/passarch/)
 
 ### Model & Artifact Scanning
 * [modelscan](https://github.com/protectai/modelscan) - _ModelScan is an open source project from Protect AI that scans models to determine if they contain unsafe code._
