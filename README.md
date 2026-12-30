@@ -53,6 +53,7 @@ If you want to contribute, create a PR or contact me [@ottosulin](https://mastod
 * [Prompt Injection Defenses](https://github.com/tldrsec/prompt-injection-defenses) - _Comprehensive collection of every practical and proposed defense against prompt injection._
 * [OWASP State of Agentic AI Security and Governance](https://genai.owasp.org/resource/state-of-agentic-ai-security-and-governance-1-0/) - _Comprehensive view of frameworks, governance models, and global regulatory standards for securing autonomous AI systems._
 * [CSA Agentic AI Red Teaming Guide](https://cloudsecurityalliance.org/artifacts/agentic-ai-red-teaming-guide) - _Cloud Security Alliance guide for red teaming autonomous AI agent systems._
+* [When git status runs an agent's code](https://bgezer.com/writing/agent-commits/) - _Tests of 720 documented git settings: which 20 run a command when an AI agent can write `.git/config`, what that gives it in a CI job, and a script that commits an agent's files safely._
 
 ### Courses, Labs & CTFs
 * [Memory Poisoning Lab](https://github.com/RishabhPande/memory-poison-lab) - _Local Python teaching lab for memory poisoning, defense and repair, using synthetic data and a scripted agent._
