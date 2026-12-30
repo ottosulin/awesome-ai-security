@@ -67,6 +67,7 @@ If you want to contribute, create a PR or contact me [@ottosulin](https://mastod
 * [AIGoat](https://github.com/AISecurityConsortium/AIGoat) - _Open-source AI security playground for LLM red teaming: 17 attack labs covering the full OWASP LLM Top 10, 9 CTF challenges, and 3 progressive defense levels, running locally with Ollama._
 * [Pwned Labs indirect prompt injection lab](https://pwnedlabs.io/explore/exploit-indirect-prompt-injection-for-azure-access) - _Hands-on lab (paid subscription): instructions planted in retrieved content take an AI assistant past its trust boundary into Azure storage and deployment credentials. A [direct injection lab](https://pwnedlabs.io/explore/breach-the-perimeter-via-prompt-injection) covers the first step._
 * [VibeHacking](https://github.com/lsszz2100/VibeHacking) - _MIT-licensed security curriculum (75 sections, 500+ chapters, 88 isolated Docker labs) built for AI-assisted study: Claude/Codex/Gemini run inside the repo as a tutor, plus an agent-skills pack, an AI-security section and a browser terminal CTF wargame. Korean-first text with English, Japanese and Chinese READMEs._
+* [Atavacron Labs Prompt-Injection Test Page](https://atavacron.com/canary/) - _A labeled sandbox with four harmless hidden instructions in an HTML comment, an aria-label, a hidden form field and a data attribute, so you can check whether your own AI browser or summarizer follows them._
 
 ### Podcasts
 * [MLSecOps podcast](https://community.mlsecops.com/public/collections/mlsecops-podcast)
