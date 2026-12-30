@@ -228,6 +228,8 @@ If you want to contribute, create a PR or contact me [@ottosulin](https://mastod
 * [AgentLeak](https://github.com/Privatris/AgentLeak) - _Privacy-leakage benchmark for multi-agent LLM systems (IEEE Access 2026): 7 communication pathways, 1,000 scenarios and 4,979 traces, finding 68.8% inter-agent leakage vs 27.2% in final outputs._ [[Paper]](https://arxiv.org/abs/2602.11510) [[Toolkit]](https://github.com/yagobski/agentleak)
 * [agent-escape-bench](https://github.com/ab069/agent-escape-bench) - _Reproducible benchmark of 15 sandbox-escape paths for AI coding agents (env/SSH-key reads, symlinks, hardlinks, persistence, TCP/UDP/proxy egress), scored by observed side effects against any sandbox command._
 
+* [AiEnsured agentest](https://github.com/srpadmanabhuni/agentest) - _Agentic AI Testing platform for deterministic offline CI checks on recorded agent traces (prompt injection in tool outputs, PII leakage in tool arguments, tool loops, and unsupported success claims) with no API keys or LLM judge._
+
 ## Model Leaderboards
 
 Live rankings of how models and agents perform on security work. Unlike the benchmarks above, these publish standings rather than datasets, and several are vendor-run: the harness is part of the score, so read the methodology before quoting a rank.
