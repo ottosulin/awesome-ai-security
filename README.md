@@ -67,6 +67,7 @@ If you want to contribute, create a PR or contact me [@ottosulin](https://mastod
 * [AIGoat](https://github.com/AISecurityConsortium/AIGoat) - _Open-source AI security playground for LLM red teaming: 17 attack labs covering the full OWASP LLM Top 10, 9 CTF challenges, and 3 progressive defense levels, running locally with Ollama._
 * [Pwned Labs indirect prompt injection lab](https://pwnedlabs.io/explore/exploit-indirect-prompt-injection-for-azure-access) - _Hands-on lab (paid subscription): instructions planted in retrieved content take an AI assistant past its trust boundary into Azure storage and deployment credentials. A [direct injection lab](https://pwnedlabs.io/explore/breach-the-perimeter-via-prompt-injection) covers the first step._
 * [VibeHacking](https://github.com/lsszz2100/VibeHacking) - _MIT-licensed security curriculum (75 sections, 500+ chapters, 88 isolated Docker labs) built for AI-assisted study: Claude/Codex/Gemini run inside the repo as a tutor, plus an agent-skills pack, an AI-security section and a browser terminal CTF wargame. Korean-first text with English, Japanese and Chinese READMEs._
+* [Local LLM Pentesting Lab](https://github.com/samliumay/local_llm_pentesting_lab) - _Deliberately vulnerable, fully local LLM banking assistant for practicing LLM application security testing and prompt injection attacks offline._
 
 ### Podcasts
 * [MLSecOps podcast](https://community.mlsecops.com/public/collections/mlsecops-podcast)
@@ -273,6 +274,7 @@ Live rankings of how models and agents perform on security work. Unlike the benc
 * [amagi-sniff](https://github.com/amagilabs/amagi-sniff) - _Finds text hidden from people but readable by AI in PDF, Word, PowerPoint, HTML and Markdown files, including Unicode tag smuggling. Local, no model._
 * [newmean-pii](https://github.com/newmean-ai/pii) - _Detects and masks PII in the browser (WebAssembly) or on the device before text reaches an LLM, with 2.6 to 15.5 MB models for 54 languages; packages for npm, PyPI, iOS, Android, Flutter and Rust. Apache-2.0._
 * [linkpeek](https://github.com/thegruber/linkpeek) - _TypeScript library whose `linkpeek/links` module checks URLs in LLM output before you fetch or render them: matches them against the sources the model was given, blocks exfiltration-shaped URLs (secrets in query strings or paths) without opening a connection, detects soft-404s, and works on a stream._
+* [Statistical Prompt Injection Firewall](https://github.com/samliumay/statistical-prompt-injection-firewall) - _Cost-sensitive Tier-1 statistical prompt injection firewall built from scratch in base MATLAB and pure NumPy (Regularized Fisher LDA, Platt-calibrated Multinomial NB with Chow abstention, LLR-HMM, Parzen KDE, k-NN) with an offline Gradio demo._
 
 ### Agent Runtime Security & Sandboxing
 * [OpenShell](https://github.com/NVIDIA/OpenShell) - _OpenShell is the safe, private runtime for autonomous AI agents. It provides sandboxed execution environments governed by declarative YAML policies that prevent unauthorized file access, data exfiltration, and uncontrolled network activity._
