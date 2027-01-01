@@ -52,6 +52,7 @@ If you want to contribute, create a PR or contact me [@ottosulin](https://mastod
 * [CoSAI – Preparing Defenders for a Changing Cybersecurity Landscape](https://github.com/cosai-oasis/ws2-defenders) - _Coalition for Secure AI workstream preparing defenders for AI-era threats._
 * [Prompt Injection Defenses](https://github.com/tldrsec/prompt-injection-defenses) - _Comprehensive collection of every practical and proposed defense against prompt injection._
 * [OWASP State of Agentic AI Security and Governance](https://genai.owasp.org/resource/state-of-agentic-ai-security-and-governance-1-0/) - _Comprehensive view of frameworks, governance models, and global regulatory standards for securing autonomous AI systems._
+* [CSA Agentic AI Red Teaming Guide](https://cloudsecurityalliance.org/artifacts/agentic-ai-red-teaming-guide) - _Cloud Security Alliance guide for red teaming autonomous AI agent systems._
 
 ### Courses, Labs & CTFs
 * [Memory Poisoning Lab](https://github.com/RishabhPande/memory-poison-lab) - _Local Python teaching lab for memory poisoning, defense and repair, using synthetic data and a scripted agent._
@@ -64,7 +65,7 @@ If you want to contribute, create a PR or contact me [@ottosulin](https://mastod
 * [Damn Vulnerable LLM Agent](https://github.com/ReversecLabs/damn-vulnerable-llm-agent) - _Intentionally vulnerable LLM agent for learning about prompt injection, tool misuse, and agent security_
 * [LLMVault](https://github.com/CyberSunil/LLMVault) - _An open-source CTF-style LLM security lab for learning the OWASP LLM Top 10 through hands-on vulnerable exercises covering prompt injection, RAG attacks, system prompt leakage, tool misuse, and agent security._
 * [AIGoat](https://github.com/AISecurityConsortium/AIGoat) - _Open-source AI security playground for LLM red teaming: 17 attack labs covering the full OWASP LLM Top 10, 9 CTF challenges, and 3 progressive defense levels, running locally with Ollama._
-* [Pwned Labs indirect prompt injection lab](https://pwnedlabs.io/explore/exploit-indirect-prompt-injection-for-azure-access) - _Free hands-on lab: instructions planted in retrieved content take an AI assistant past its trust boundary into Azure storage and deployment credentials. A [direct injection lab](https://pwnedlabs.io/explore/breach-the-perimeter-via-prompt-injection) covers the first step._
+* [Pwned Labs indirect prompt injection lab](https://pwnedlabs.io/explore/exploit-indirect-prompt-injection-for-azure-access) - _Hands-on lab (paid subscription): instructions planted in retrieved content take an AI assistant past its trust boundary into Azure storage and deployment credentials. A [direct injection lab](https://pwnedlabs.io/explore/breach-the-perimeter-via-prompt-injection) covers the first step._
 * [VibeHacking](https://github.com/lsszz2100/VibeHacking) - _MIT-licensed security curriculum (75 sections, 500+ chapters, 88 isolated Docker labs) built for AI-assisted study: Claude/Codex/Gemini run inside the repo as a tutor, plus an agent-skills pack, an AI-security section and a browser terminal CTF wargame. Korean-first text with English, Japanese and Chinese READMEs._
 
 ### Podcasts
@@ -226,6 +227,8 @@ If you want to contribute, create a PR or contact me [@ottosulin](https://mastod
 * [auto-pen-bench](https://github.com/lucagioacchini/auto-pen-bench) - _Benchmark for evaluating automated penetration testing agents across network and web application scenarios_
 * [AgentLeak](https://github.com/Privatris/AgentLeak) - _Privacy-leakage benchmark for multi-agent LLM systems (IEEE Access 2026): 7 communication pathways, 1,000 scenarios and 4,979 traces, finding 68.8% inter-agent leakage vs 27.2% in final outputs._ [[Paper]](https://arxiv.org/abs/2602.11510) [[Toolkit]](https://github.com/yagobski/agentleak)
 * [agent-escape-bench](https://github.com/ab069/agent-escape-bench) - _Reproducible benchmark of 15 sandbox-escape paths for AI coding agents (env/SSH-key reads, symlinks, hardlinks, persistence, TCP/UDP/proxy egress), scored by observed side effects against any sandbox command._
+
+* [AiEnsured agentest](https://github.com/srpadmanabhuni/agentest) - _Agentic AI Testing platform for deterministic offline CI checks on recorded agent traces (prompt injection in tool outputs, PII leakage in tool arguments, tool loops, and unsupported success claims) with no API keys or LLM judge._
 
 ## Model Leaderboards
 
@@ -412,6 +415,7 @@ Live rankings of how models and agents perform on security work. Unlike the benc
 * [Antares (1B & 350M)](https://huggingface.co/collections/fdtn-ai/antares) - _Agentic models for vulnerability localization by fdtn-ai. Available in 2B and 0.4B parameter variants, designed to autonomously identify and localize vulnerabilities in code._
 * [CyberSecQwen-4B](https://huggingface.co/lablab-ai-amd-developer-hackathon/CyberSecQwen-4B) - _4B-parameter CTI specialist fine-tuned from Qwen3-4B-Instruct-2507 for cybersecurity threat intelligence.
 * [Meta-SecAlign-8B / Meta-SecAlign-70B](https://github.com/facebookresearch/Meta_SecAlign) - _Security-aligned Llama models fine-tuned to resist prompt injection attacks, maintaining instruction hierarchy even under adversarial inputs_
+* [Qwen4-35B-A3B-Cyber](https://huggingface.co/InfronAI/Qwen4-35B-A3B-Cyber) - _Experimental Apache-2.0 Qwen4 LoRA adapter for defensive engineering, over-refusal recovery and work-order authorization boundaries; author-reported held-out evidence is incomplete._
 * [Lily-Cybersecurity-7B](https://huggingface.co/segolilylabs/Lily-Cybersecurity-7B-v0.2-GGUF) - _Cybersecurity-tuned 7B chat model optimized for security analysis, vulnerability explanation, and threat intelligence tasks._
 
 ### Cybersecurity-Tuned Text Generation
@@ -440,6 +444,7 @@ Live rankings of how models and agents perform on security work. Unlike the benc
 * [Llama-3.1-Nemotron Safety Guard 8B v3](https://huggingface.co/nvidia/Llama-3.1-Nemotron-Safety-Guard-8B-v3) - _NVIDIA's multilingual content safety guard model (Llama-3.1-8B base) classifying prompts and responses as safe/unsafe with violated categories from a user-supplied taxonomy. 9 languages supported, 20+ zero-shot._
 * [SecRoBERTa](https://huggingface.co/jackaduma/SecRoBERTa) - _RoBERTa model trained on cybersecurity text for improved performance on security domain tasks._
 * [SecBERT](https://huggingface.co/jackaduma/SecBERT) - _BERT model pre-trained on cybersecurity corpora for security-specific NLP tasks._
+* [CTI-BERT](https://huggingface.co/ibm-research/CTI-BERT) - _IBM Research BERT model tuned on security text for cyber threat intelligence extraction._
 
 ## Datasets
 
@@ -455,4 +460,5 @@ Live rankings of how models and agents perform on security work. Unlike the benc
 * [RAGProbe Bench v2](https://huggingface.co/datasets/Khushi-7/ragprobe-bench) - _800 items for prompt-injection testing: 138 attacks that score themselves through planted canaries, plus 662 labelled detection probes, in English, German, Spanish and French. Every item tagged with OWASP risk, technique, language, source and licence, with train/dev/test splits and a datasheet._
 * [Quadrat-IPI](https://huggingface.co/datasets/mihailgribov/quadrat-ipi) - _Indirect prompt injection evaluation dataset with 16,800 injections across 92 attack types and 63,000 clean documents, supporting evaluation down to 0.1% FPR. ODC-BY._
 * [AI Supply-Chain Ledger](https://huggingface.co/datasets/SpiliosDmk/ai-supply-chain-ledger) - _Timestamped removals, bans, deprecations and gating changes across 15 AI model hubs, MCP registries and plugin/extension registries (Hugging Face, official MCP Registry, Open VSX, ComfyUI, Mozilla Add-ons and more). Updated weekly, CC-BY-4.0, DOI 10.5281/zenodo.25450300._
+* [ToxiGen](https://github.com/microsoft/ToxiGen) - _Microsoft dataset and code for generating toxic text to test content moderation systems (ACL 2022)._
   
