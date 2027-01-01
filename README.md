@@ -230,6 +230,8 @@ If you want to contribute, create a PR or contact me [@ottosulin](https://mastod
 
 * [AiEnsured agentest](https://github.com/srpadmanabhuni/agentest) - _Agentic AI Testing platform for deterministic offline CI checks on recorded agent traces (prompt injection in tool outputs, PII leakage in tool arguments, tool loops, and unsupported success claims) with no API keys or LLM judge._
 
+* [QuestionnaireBench](https://github.com/KUSHALPURIRI7/questionnairebench) - _Open benchmark measuring how accurately AI models answer vendor security questionnaires with policy-section citations and abstain on unanswerable questions (360 original questions, 4 synthetic company policy packs, SOC 2 / ISO 27001 / GDPR / DPDP mappings)._ [[Dataset]](https://huggingface.co/datasets/4567kp/questionnairebench) [[Leaderboard]](https://kushalpuriri7.github.io/questionnairebench/)
+
 ## Model Leaderboards
 
 Live rankings of how models and agents perform on security work. Unlike the benchmarks above, these publish standings rather than datasets, and several are vendor-run: the harness is part of the score, so read the methodology before quoting a rank.
