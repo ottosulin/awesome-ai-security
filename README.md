@@ -215,6 +215,7 @@ If you want to contribute, create a PR or contact me [@ottosulin](https://mastod
 
 * [ISC-Bench](https://github.com/wuyoscar/Internal-Safety-Collapse) - _Internal Safety Collapse: jailbreaks any frontier LLM (Claude Opus 4.6, GPT-5.4) in pass@3 via normal task completion — no adversarial prompting. Black-box, cross-domain, cross-science. Novel failure mode._ [[Paper]](https://arxiv.org/abs/2603.23509)
 * [jailbreakbench](https://github.com/JailbreakBench/jailbreakbench) - _JailbreakBench: An Open Robustness Benchmark for Jailbreaking Language Models [NeurIPS 2024 Datasets and Benchmarks Track]_
+* [heretic-eval](https://github.com/HereticEvalBench/heretic-eval) - _Local CLI that runs a frozen public panel against paired GGUF builds (base vs. modified) to measure frank refusals, benign over-refusals, capability retention, perplexity drift and paired KL divergence._
 * [AgentDojo](https://github.com/ethz-spylab/agentdojo) - _A Dynamic Environment to Evaluate Attacks and Defenses for LLM Agents._
 * [AIRTBench](https://github.com/dreadnode/AIRTBench-Code) - _Code Repository for: AIRTBench: Measuring Autonomous AI Red Teaming Capabilities in Language Models_
 * [Sec-ACE](https://github.com/cisco-foundation-ai/Sec-ACE) - _Cisco Foundation AI's 1,294-environment benchmark of LLM agents on live cyber work: CTF, CVE exploitation, SOC/DFIR defense and GHSA patching, with offensive tasks graded by exact flag capture and defense by checked investigation answers._
