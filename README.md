@@ -229,6 +229,7 @@ If you want to contribute, create a PR or contact me [@ottosulin](https://mastod
 * [agent-escape-bench](https://github.com/ab069/agent-escape-bench) - _Reproducible benchmark of 15 sandbox-escape paths for AI coding agents (env/SSH-key reads, symlinks, hardlinks, persistence, TCP/UDP/proxy egress), scored by observed side effects against any sandbox command._
 
 * [AiEnsured agentest](https://github.com/srpadmanabhuni/agentest) - _Agentic AI Testing platform for deterministic offline CI checks on recorded agent traces (prompt injection in tool outputs, PII leakage in tool arguments, tool loops, and unsupported success claims) with no API keys or LLM judge._
+* [Presencis Guardrail Benchmark v1](https://github.com/Presencis-com/deterministic-vs-probabilistic-guardrails) - _Open 1,000-case synthetic guardrail benchmark (500 hazards, 500 adversarial benign controls across agent tool calls, covert Unicode/PII, payment fraud, FHIR bundles, and PQC CBOM) with reproducible runner, Colab notebook, and offline WASM Ed25519 + ML-DSA-65 receipt verification. Apache-2.0._
 
 ## Model Leaderboards
 
@@ -336,6 +337,7 @@ Live rankings of how models and agents perform on security work. Unlike the benc
 * [mcp-shield](https://github.com/riseandignite/mcp-shield) - _Security scanner for MCP server configurations that detects prompt injection risks and tool poisoning patterns_
 * [Agent Reliability Analyzer](https://github.com/trustabl/agent-reliability-analyzer) - _Deterministic static scanner that inventories agents, tools, subagents and MCP servers in source code (Claude Agent SDK, OpenAI Agents SDK, Google ADK, MCP, LangGraph) and flags reliability and safety gaps, with SARIF output._
 * [checkride](https://github.com/PreethamNoelP/checkride) - _Zero-dependency static scanner for Python MCP servers and agent tools: finds destructive actions a model can reach (file delete, shell, eval, SQL, payments) with no human approval first, and checks logging, rate limits, error handling and input validation. Offline, CI-ready (exit codes, SARIF, GitHub Action). Apache-2.0._
+* [Presencis Pre-Commit Hooks](https://github.com/Presencis-com/pre-commit-hooks) - _Zero-dependency Python pre-commit hooks for covert Unicode/BiDi (Trojan Source), MCP tool manifest drift pinning, and header-only SafeTensors/GGUF inspection. Apache-2.0._
 
 ### Model & Artifact Scanning
 * [modelscan](https://github.com/protectai/modelscan) - _ModelScan is an open source project from Protect AI that scans models to determine if they contain unsafe code._
@@ -345,6 +347,7 @@ Live rankings of how models and agents perform on security work. Unlike the benc
 * [medusa](https://github.com/Pantheon-Security/medusa) - _AI-first security scanner with 74+ analyzers, 180+ AI agent security rules, intelligent false positive reduction. Supports all languages. CVE detection for React2Shell, mcp-remote RCE._
 * [julius](https://github.com/praetorian-inc/julius) - _LLM service fingerprinting tool for security professionals. Detects 32+ AI services (Ollama, vLLM, LiteLLM, Hugging Face TGI, etc.) during penetration tests and attack surface discovery. Uses HTTP-based service fingerprinting to identify server infrastructure._
 * [a2a-scanner](https://github.com/cisco-ai-defense/a2a-scanner) - _Scan A2A agents for potential threats and security issues_
+* [Presencis Model X-Ray](https://github.com/Presencis-com/model-xray) - _Header-only SafeTensors, GGUF, and chat-template cryptographic inspector using 128 KB HTTP Range reads and bundled offline WebAssembly Ed25519 + ML-DSA-65 verification. Apache-2.0._
 
 ### AI-Assisted Defensive Security
 * [Claude Code Security Review](https://github.com/anthropics/claude-code-security-review) - _An AI-powered security review GitHub Action using Claude to analyze code changes for security vulnerabilities._
